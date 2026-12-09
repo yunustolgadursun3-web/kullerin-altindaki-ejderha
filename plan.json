@@ -1,0 +1,1422 @@
+{
+  "title": "KÜLLERİN ALTINDAKİ EJDERHA",
+  "subtitle": "Ejderha Lordunun Gizli Hayatı",
+  "storageId": "kullerin-altindaki-ejderha",
+  "author": "",
+  "genre": [
+    "Fantastik",
+    "Ejderhalar",
+    "Gizem",
+    "Macera"
+  ],
+  "kicker": "İki kitap · 30 bölüm ve prolog",
+  "coverBrand": "Küllerin Altındaki Ejderha · Aurelia Arşivi",
+  "edition": "TAM ROMAN",
+  "coverLocation": "Aurelia · Ravenhill · Valthera",
+  "coverMark": "✦",
+  "cover": {
+    "src": "assets/images/ejderha-cover.webp",
+    "alt": "Kael Draven Ravenhill’deki demirhanesinde. Dağların üstünde beyaz ejderha Aethor görülüyor.",
+    "width": 960,
+    "height": 1440
+  },
+  "reader": {
+    "appendEndPage": true,
+    "appendLetter": false,
+    "frontmatter": false,
+    "chapterEndings": true
+  },
+  "end": {
+    "title": "KÜLLERİN ALTINDAKİ EJDERHA",
+    "mood": "umut"
+  },
+  "sceneSounds": false,
+  "keywords": [
+    "Kael",
+    "Elis",
+    "Elena",
+    "Seraphine",
+    "Arven",
+    "Lyra",
+    "Aethor",
+    "Malrec",
+    "Nerath"
+  ],
+  "chapters": [
+    {
+      "id": "prolog",
+      "number": 0,
+      "sourceChapter": 0,
+      "title": "PROLOG — Bir Krallığın Son Gecesi",
+      "volume": 1,
+      "offset": 91,
+      "mood": "gizem",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "aurelia",
+      "anchor": "Aurelia Krallığı'nın tarih kitaplarında, bundan yirmi dokuz yıl önce yaşanan büyük savaşın yalnızca birkaç sayfalık kaydı bulunurdu.",
+      "artAfter": true,
+      "previewQuote": "Aurelia Krallığı'nın tarih kitaplarında, bundan yirmi dokuz yıl önce yaşanan büyük savaşın yalnızca birkaç sayfalık kaydı bulunurdu.",
+      "previewUnlock": 255,
+      "images": [
+        {
+          "id": "kul-saray",
+          "src": "assets/images/kul-saray.webp",
+          "alt": "Kül altında eski Aurelia gecesi.",
+          "width": 587,
+          "height": 440,
+          "anchor": "Aurelia Krallığı'nın tarih kitaplarında, bundan yirmi dokuz yıl önce yaşanan büyük savaşın yalnızca birkaç sayfalık kaydı bulunurdu.",
+          "artAfter": true,
+          "placement": "full",
+          "unlock": 255
+        }
+      ],
+      "galleryImage": {
+        "id": "kul-saray",
+        "src": "assets/images/kul-saray.webp",
+        "alt": "Kül altında eski Aurelia gecesi.",
+        "width": 587,
+        "height": 440,
+        "anchor": "Aurelia Krallığı'nın tarih kitaplarında, bundan yirmi dokuz yıl önce yaşanan büyük savaşın yalnızca birkaç sayfalık kaydı bulunurdu.",
+        "artAfter": true,
+        "placement": "full",
+        "unlock": 255
+      }
+    },
+    {
+      "id": "chapter-01",
+      "number": 1,
+      "sourceChapter": 1,
+      "title": "BÖLÜM 1 — Ravenhill'de Sessiz Bir Sabah",
+      "volume": 1,
+      "offset": 6655,
+      "mood": "umut",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "ravenhill",
+      "anchor": "Ravenhill'de sabahlar diğer şehirlerden farklıydı.",
+      "artAfter": true,
+      "previewQuote": "Ravenhill'de sabahlar diğer şehirlerden farklıydı.",
+      "previewUnlock": 6749,
+      "images": [
+        {
+          "id": "kael-demirhane",
+          "src": "assets/images/kael-demirhane.webp",
+          "alt": "Kael Ravenhill’de demir döver.",
+          "width": 588,
+          "height": 440,
+          "anchor": "Ravenhill'de sabahlar diğer şehirlerden farklıydı.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 6749
+        },
+        {
+          "id": "elis-elma",
+          "src": "assets/images/elis-elma.webp",
+          "alt": "Elis, elma sepetiyle Kael’in demirhanesine gelir.",
+          "width": 587,
+          "height": 440,
+          "anchor": "Küçük kızın üzerinde mavi bir elbise vardı. Saçları iki yandan örülmüş, ayakkabılarının üzerinde çamur lekeleri oluşmuştu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 11228
+        }
+      ],
+      "galleryImage": {
+        "id": "kael-demirhane",
+        "src": "assets/images/kael-demirhane.webp",
+        "alt": "Kael Ravenhill’de demir döver.",
+        "width": 588,
+        "height": 440,
+        "anchor": "Ravenhill'de sabahlar diğer şehirlerden farklıydı.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 6749
+      }
+    },
+    {
+      "id": "chapter-02",
+      "number": 2,
+      "sourceChapter": 2,
+      "title": "BÖLÜM 2 — Eski Belgeler",
+      "volume": 1,
+      "offset": 14593,
+      "mood": "gergin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "ravenhill",
+      "anchor": "Elena o akşam Elis'i yatırdıktan sonra mutfaktaki küçük masaya oturdu.",
+      "artAfter": true,
+      "previewQuote": "Elena o akşam Elis'i yatırdıktan sonra mutfaktaki küçük masaya oturdu.",
+      "previewUnlock": 14690,
+      "images": [
+        {
+          "id": "eski-belgeler",
+          "src": "assets/images/eski-belgeler.webp",
+          "alt": "Elena, Elis uyuduktan sonra eski belgeleri açar.",
+          "width": 764,
+          "height": 508,
+          "anchor": "Elena o akşam Elis'i yatırdıktan sonra mutfaktaki küçük masaya oturdu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 14690
+        }
+      ],
+      "galleryImage": {
+        "id": "eski-belgeler",
+        "src": "assets/images/eski-belgeler.webp",
+        "alt": "Elena, Elis uyuduktan sonra eski belgeleri açar.",
+        "width": 764,
+        "height": 508,
+        "anchor": "Elena o akşam Elis'i yatırdıktan sonra mutfaktaki küçük masaya oturdu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 14690
+      }
+    },
+    {
+      "id": "chapter-03",
+      "number": 3,
+      "sourceChapter": 3,
+      "title": "BÖLÜM 3 — Kraliçenin Emri",
+      "volume": 1,
+      "offset": 18292,
+      "mood": "sakin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "valthera",
+      "anchor": "Ertesi sabah Valthera Sarayı'nda olağan dışı bir toplantı düzenlendi.",
+      "artAfter": true,
+      "previewQuote": "Ertesi sabah Valthera Sarayı'nda olağan dışı bir toplantı düzenlendi.",
+      "previewUnlock": 18390,
+      "images": [
+        {
+          "id": "kralice-emri",
+          "src": "assets/images/kralice-emri.webp",
+          "alt": "Seraphine sarayda bir toplantı düzenler.",
+          "width": 764,
+          "height": 508,
+          "anchor": "Ertesi sabah Valthera Sarayı'nda olağan dışı bir toplantı düzenlendi.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 18390
+        }
+      ],
+      "galleryImage": {
+        "id": "kralice-emri",
+        "src": "assets/images/kralice-emri.webp",
+        "alt": "Seraphine sarayda bir toplantı düzenler.",
+        "width": 764,
+        "height": 508,
+        "anchor": "Ertesi sabah Valthera Sarayı'nda olağan dışı bir toplantı düzenlendi.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 18390
+      }
+    },
+    {
+      "id": "chapter-04",
+      "number": 4,
+      "sourceChapter": 4,
+      "title": "BÖLÜM 4 — Saraya Giden Yol",
+      "volume": 1,
+      "offset": 22042,
+      "mood": "gizem",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "ravenhill",
+      "anchor": "Kael, kraliyet muhafızlarını demirhanenin önünde gördüğünde şaşırmadı.",
+      "artAfter": true,
+      "previewQuote": "Kael, kraliyet muhafızlarını demirhanenin önünde gördüğünde şaşırmadı.",
+      "previewUnlock": 22144,
+      "images": [
+        {
+          "id": "saray-yolu",
+          "src": "assets/images/saray-yolu.webp",
+          "alt": "Kael, demirhanenin önünde kraliyet muhafızlarıyla karşılaşır.",
+          "width": 764,
+          "height": 508,
+          "anchor": "Kael, kraliyet muhafızlarını demirhanenin önünde gördüğünde şaşırmadı.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 22144
+        }
+      ],
+      "galleryImage": {
+        "id": "saray-yolu",
+        "src": "assets/images/saray-yolu.webp",
+        "alt": "Kael, demirhanenin önünde kraliyet muhafızlarıyla karşılaşır.",
+        "width": 764,
+        "height": 508,
+        "anchor": "Kael, kraliyet muhafızlarını demirhanenin önünde gördüğünde şaşırmadı.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 22144
+      }
+    },
+    {
+      "id": "chapter-05",
+      "number": 5,
+      "sourceChapter": 5,
+      "title": "BÖLÜM 5 — Ejderha Lordu ve Kraliçe",
+      "volume": 1,
+      "offset": 24637,
+      "mood": "umut",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "valthera",
+      "anchor": "Valthera'ya ulaştıklarında güneş batmak üzereydi.",
+      "artAfter": true,
+      "previewQuote": "Valthera'ya ulaştıklarında güneş batmak üzereydi.",
+      "previewUnlock": 24725,
+      "images": [
+        {
+          "id": "valthera-varis",
+          "src": "assets/images/valthera-varis.webp",
+          "alt": "Kael gün batımında Valthera’ya varır.",
+          "width": 588,
+          "height": 439,
+          "anchor": "Valthera'ya ulaştıklarında güneş batmak üzereydi.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 24725
+        }
+      ],
+      "galleryImage": {
+        "id": "valthera-varis",
+        "src": "assets/images/valthera-varis.webp",
+        "alt": "Kael gün batımında Valthera’ya varır.",
+        "width": 588,
+        "height": 439,
+        "anchor": "Valthera'ya ulaştıklarında güneş batmak üzereydi.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 24725
+      }
+    },
+    {
+      "id": "chapter-06",
+      "number": 6,
+      "sourceChapter": 6,
+      "title": "BÖLÜM 6 — Sarayın İçindeki Düşman",
+      "volume": 1,
+      "offset": 28453,
+      "mood": "gergin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "valthera",
+      "anchor": "Koridorun sonunda iki muhafız yerde yatıyordu.",
+      "artAfter": true,
+      "previewQuote": "Koridorun sonunda iki muhafız yerde yatıyordu.",
+      "previewUnlock": 28537,
+      "images": [
+        {
+          "id": "saray-koridoru",
+          "src": "assets/images/saray-koridoru.webp",
+          "alt": "Valthera Sarayı’nın taş koridoru.",
+          "width": 764,
+          "height": 508,
+          "anchor": "Koridorun sonunda iki muhafız yerde yatıyordu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 28537
+        }
+      ],
+      "galleryImage": {
+        "id": "saray-koridoru",
+        "src": "assets/images/saray-koridoru.webp",
+        "alt": "Valthera Sarayı’nın taş koridoru.",
+        "width": 764,
+        "height": 508,
+        "anchor": "Koridorun sonunda iki muhafız yerde yatıyordu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 28537
+      }
+    },
+    {
+      "id": "chapter-07",
+      "number": 7,
+      "sourceChapter": 7,
+      "title": "BÖLÜM 7 — Dört Yıllık Sır",
+      "volume": 1,
+      "offset": 30803,
+      "mood": "sakin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "valthera",
+      "anchor": "Seraphine, Kael'i sarayın eski arşiv bölümüne götürdü.",
+      "artAfter": true,
+      "previewQuote": "Seraphine, Kael'i sarayın eski arşiv bölümüne götürdü.",
+      "previewUnlock": 31317,
+      "images": [
+        {
+          "id": "seraphine-arsiv",
+          "src": "assets/images/seraphine-arsiv.webp",
+          "alt": "Kraliçe Seraphine mum ışığında saray arşivinde.",
+          "width": 587,
+          "height": 439,
+          "anchor": "Seraphine, Kael'i sarayın eski arşiv bölümüne götürdü.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 31317
+        }
+      ],
+      "galleryImage": {
+        "id": "seraphine-arsiv",
+        "src": "assets/images/seraphine-arsiv.webp",
+        "alt": "Kraliçe Seraphine mum ışığında saray arşivinde.",
+        "width": 587,
+        "height": 439,
+        "anchor": "Seraphine, Kael'i sarayın eski arşiv bölümüne götürdü.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 31317
+      }
+    },
+    {
+      "id": "chapter-08",
+      "number": 8,
+      "sourceChapter": 8,
+      "title": "BÖLÜM 8 — Bir Kız Çocuğunun Sorusu",
+      "volume": 1,
+      "offset": 33405,
+      "mood": "gizem",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "ravenhill",
+      "anchor": "Ama bunun için önce Kızıl Mühür'ün gerçeğini öğrenmesi gerekiyordu.",
+      "artAfter": true,
+      "previewQuote": "Ama bunun için önce Kızıl Mühür'ün gerçeğini öğrenmesi gerekiyordu.",
+      "previewUnlock": 37509,
+      "images": [
+        {
+          "id": "kizil-muhur",
+          "src": "assets/images/kizil-muhur.webp",
+          "alt": "Kael, Kızıl Mühür’ü ve geçmişini düşünür.",
+          "width": 587,
+          "height": 439,
+          "anchor": "Ama bunun için önce Kızıl Mühür'ün gerçeğini öğrenmesi gerekiyordu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 37509
+        }
+      ],
+      "galleryImage": {
+        "id": "kizil-muhur",
+        "src": "assets/images/kizil-muhur.webp",
+        "alt": "Kael, Kızıl Mühür’ü ve geçmişini düşünür.",
+        "width": 587,
+        "height": 439,
+        "anchor": "Ama bunun için önce Kızıl Mühür'ün gerçeğini öğrenmesi gerekiyordu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 37509
+      }
+    },
+    {
+      "id": "chapter-09",
+      "number": 9,
+      "sourceChapter": 9,
+      "title": "BÖLÜM 9 — DOĞU KALESİ'NİN SON MUHAFIZI",
+      "volume": 1,
+      "offset": 37649,
+      "mood": "umut",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "valthera",
+      "anchor": "Önünde açılmış harita üzerinde üç yer işaretlenmişti.",
+      "artAfter": true,
+      "previewQuote": "Önünde açılmış harita üzerinde üç yer işaretlenmişti.",
+      "previewUnlock": 38220,
+      "images": [
+        {
+          "id": "dogu-haritasi",
+          "src": "assets/images/dogu-haritasi.webp",
+          "alt": "Saray odasında Kael’in önünde Doğu Kalesi’ne giden harita.",
+          "width": 587,
+          "height": 440,
+          "anchor": "Önünde açılmış harita üzerinde üç yer işaretlenmişti.",
+          "artAfter": true,
+          "placement": "full",
+          "unlock": 38220
+        }
+      ],
+      "galleryImage": {
+        "id": "dogu-haritasi",
+        "src": "assets/images/dogu-haritasi.webp",
+        "alt": "Saray odasında Kael’in önünde Doğu Kalesi’ne giden harita.",
+        "width": 587,
+        "height": 440,
+        "anchor": "Önünde açılmış harita üzerinde üç yer işaretlenmişti.",
+        "artAfter": true,
+        "placement": "full",
+        "unlock": 38220
+      }
+    },
+    {
+      "id": "chapter-10",
+      "number": 10,
+      "sourceChapter": 10,
+      "title": "BÖLÜM 10 — ÖLÜLERİN ARASINDAKİ CANLI",
+      "volume": 1,
+      "offset": 46028,
+      "mood": "gergin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "dogu-kalesi",
+      "anchor": "Doğuya uzanan yol, sabahın ilk ışıklarıyla birlikte sislerin arasına gömülmüştü.",
+      "artAfter": true,
+      "previewQuote": "Doğuya uzanan yol, sabahın ilk ışıklarıyla birlikte sislerin arasına gömülmüştü.",
+      "previewUnlock": 46146,
+      "images": [
+        {
+          "id": "sisli-dogu-yolu",
+          "src": "assets/images/sisli-dogu-yolu.webp",
+          "alt": "Kael ve Arven sisli doğu yolunda.",
+          "width": 588,
+          "height": 440,
+          "anchor": "Doğuya uzanan yol, sabahın ilk ışıklarıyla birlikte sislerin arasına gömülmüştü.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 46146
+        }
+      ],
+      "galleryImage": {
+        "id": "sisli-dogu-yolu",
+        "src": "assets/images/sisli-dogu-yolu.webp",
+        "alt": "Kael ve Arven sisli doğu yolunda.",
+        "width": 588,
+        "height": 440,
+        "anchor": "Doğuya uzanan yol, sabahın ilk ışıklarıyla birlikte sislerin arasına gömülmüştü.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 46146
+      }
+    },
+    {
+      "id": "chapter-11",
+      "number": 11,
+      "sourceChapter": 11,
+      "title": "BÖLÜM 11 — KAYIP VARİS",
+      "volume": 1,
+      "offset": 60135,
+      "mood": "sakin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "dogu-kalesi",
+      "anchor": "Kael ise annesinin karşısında, küçük odada hareketsiz duruyordu.",
+      "artAfter": true,
+      "previewQuote": "Kael ise annesinin karşısında, küçük odada hareketsiz duruyordu.",
+      "previewUnlock": 60419,
+      "images": [
+        {
+          "id": "kayip-varis",
+          "src": "assets/images/kayip-varis.webp",
+          "alt": "Kael, Doğu Kalesi’nde annesiyle karşı karşıya.",
+          "width": 587,
+          "height": 440,
+          "anchor": "Kael ise annesinin karşısında, küçük odada hareketsiz duruyordu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 60419
+        }
+      ],
+      "galleryImage": {
+        "id": "kayip-varis",
+        "src": "assets/images/kayip-varis.webp",
+        "alt": "Kael, Doğu Kalesi’nde annesiyle karşı karşıya.",
+        "width": 587,
+        "height": 440,
+        "anchor": "Kael ise annesinin karşısında, küçük odada hareketsiz duruyordu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 60419
+      }
+    },
+    {
+      "id": "chapter-12",
+      "number": 12,
+      "sourceChapter": 12,
+      "title": "BÖLÜM 12 — YERALTI ŞEHRİ",
+      "volume": 1,
+      "offset": 63726,
+      "mood": "gizem",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "yeralti-sehri",
+      "anchor": "Gizli geçidin sonunda geniş bir merdiven uzanıyordu. Taş basamaklar, kalenin altındaki karanlığa doğru ilerliyordu.",
+      "artAfter": true,
+      "previewQuote": "Gizli geçidin sonunda geniş bir merdiven uzanıyordu. Taş basamaklar, kalenin altındaki karanlığa doğru ilerliyordu.",
+      "previewUnlock": 63867,
+      "images": [
+        {
+          "id": "yeralti-sehri",
+          "src": "assets/images/yeralti-sehri.webp",
+          "alt": "Doğu Kalesi’nin altında kayalara oyulmuş şehir.",
+          "width": 587,
+          "height": 439,
+          "anchor": "Gizli geçidin sonunda geniş bir merdiven uzanıyordu. Taş basamaklar, kalenin altındaki karanlığa doğru ilerliyordu.",
+          "artAfter": true,
+          "placement": "full",
+          "unlock": 63867
+        }
+      ],
+      "galleryImage": {
+        "id": "yeralti-sehri",
+        "src": "assets/images/yeralti-sehri.webp",
+        "alt": "Doğu Kalesi’nin altında kayalara oyulmuş şehir.",
+        "width": 587,
+        "height": 439,
+        "anchor": "Gizli geçidin sonunda geniş bir merdiven uzanıyordu. Taş basamaklar, kalenin altındaki karanlığa doğru ilerliyordu.",
+        "artAfter": true,
+        "placement": "full",
+        "unlock": 63867
+      }
+    },
+    {
+      "id": "chapter-13",
+      "number": 13,
+      "sourceChapter": 13,
+      "title": "BÖLÜM 13 — LYRANIN GİZLİ DEFTERİ",
+      "volume": 1,
+      "offset": 66929,
+      "mood": "umut",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "ravenhill",
+      "anchor": "Ravenhill'de Elena, Lyra'nın defterini masanın üzerine açmıştı.",
+      "artAfter": true,
+      "previewQuote": "Ravenhill'de Elena, Lyra'nın defterini masanın üzerine açmıştı.",
+      "previewUnlock": 67026,
+      "images": [
+        {
+          "id": "lyra-defteri",
+          "src": "assets/images/lyra-defteri.webp",
+          "alt": "Lyra’nın eski defteri Ravenhill’de Elena’nın masasında.",
+          "width": 588,
+          "height": 439,
+          "anchor": "Ravenhill'de Elena, Lyra'nın defterini masanın üzerine açmıştı.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 67026
+        }
+      ],
+      "galleryImage": {
+        "id": "lyra-defteri",
+        "src": "assets/images/lyra-defteri.webp",
+        "alt": "Lyra’nın eski defteri Ravenhill’de Elena’nın masasında.",
+        "width": 588,
+        "height": 439,
+        "anchor": "Ravenhill'de Elena, Lyra'nın defterini masanın üzerine açmıştı.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 67026
+      }
+    },
+    {
+      "id": "chapter-14",
+      "number": 14,
+      "sourceChapter": 14,
+      "title": "BÖLÜM 14 — İKİ KARDEŞİN YOLU",
+      "volume": 1,
+      "offset": 69277,
+      "mood": "gergin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "yeralti-sehri",
+      "anchor": "Yeraltı şehrinde Kael, taş levhada gördüğü görüntünün etkisinden çıkamamıştı.",
+      "artAfter": true,
+      "previewQuote": "Yeraltı şehrinde Kael, taş levhada gördüğü görüntünün etkisinden çıkamamıştı.",
+      "previewUnlock": 69384,
+      "images": [
+        {
+          "id": "iki-kardes",
+          "src": "assets/images/iki-kardes.webp",
+          "alt": "Kardeşlerin ayrılan yolları.",
+          "width": 587,
+          "height": 439,
+          "anchor": "Yeraltı şehrinde Kael, taş levhada gördüğü görüntünün etkisinden çıkamamıştı.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 69384
+        }
+      ],
+      "galleryImage": {
+        "id": "iki-kardes",
+        "src": "assets/images/iki-kardes.webp",
+        "alt": "Kardeşlerin ayrılan yolları.",
+        "width": 587,
+        "height": 439,
+        "anchor": "Yeraltı şehrinde Kael, taş levhada gördüğü görüntünün etkisinden çıkamamıştı.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 69384
+      }
+    },
+    {
+      "id": "chapter-15",
+      "number": 15,
+      "sourceChapter": 15,
+      "title": "BÖLÜM 15 — KIZIL MÜHRÜN UYANIŞI",
+      "volume": 1,
+      "offset": 72212,
+      "mood": "sakin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "kuzey-tapinagi",
+      "anchor": "Malrec, kuzeydeki eski tapınağın altında bulunan geniş salonda bekliyordu.",
+      "artAfter": true,
+      "previewQuote": "Malrec, kuzeydeki eski tapınağın altında bulunan geniş salonda bekliyordu.",
+      "previewUnlock": 72319,
+      "images": [
+        {
+          "id": "muhur-uyanis",
+          "src": "assets/images/muhur-uyanis.webp",
+          "alt": "Kızıl Mühür kuzey tapınağında yeniden uyanır.",
+          "width": 720,
+          "height": 358,
+          "anchor": "Malrec, kuzeydeki eski tapınağın altında bulunan geniş salonda bekliyordu.",
+          "artAfter": true,
+          "placement": "full",
+          "unlock": 72319
+        }
+      ],
+      "galleryImage": {
+        "id": "muhur-uyanis",
+        "src": "assets/images/muhur-uyanis.webp",
+        "alt": "Kızıl Mühür kuzey tapınağında yeniden uyanır.",
+        "width": 720,
+        "height": 358,
+        "anchor": "Malrec, kuzeydeki eski tapınağın altında bulunan geniş salonda bekliyordu.",
+        "artAfter": true,
+        "placement": "full",
+        "unlock": 72319
+      }
+    },
+    {
+      "id": "chapter-16",
+      "number": 16,
+      "sourceChapter": 16,
+      "title": "BÖLÜM 16 — ELENA'NIN SEÇİMİ",
+      "volume": 1,
+      "offset": 74212,
+      "mood": "gizem",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "ravenhill",
+      "anchor": "Ertesi sabah Ravenhill'in meydanında insanlar toplanmıştı.",
+      "artAfter": true,
+      "previewQuote": "Ertesi sabah Ravenhill'in meydanında insanlar toplanmıştı.",
+      "previewUnlock": 74299,
+      "images": [
+        {
+          "id": "elena-secimi",
+          "src": "assets/images/elena-secimi.webp",
+          "alt": "Elena kararını verir.",
+          "width": 720,
+          "height": 358,
+          "anchor": "Ertesi sabah Ravenhill'in meydanında insanlar toplanmıştı.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 74299
+        }
+      ],
+      "galleryImage": {
+        "id": "elena-secimi",
+        "src": "assets/images/elena-secimi.webp",
+        "alt": "Elena kararını verir.",
+        "width": 720,
+        "height": 358,
+        "anchor": "Ertesi sabah Ravenhill'in meydanında insanlar toplanmıştı.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 74299
+      }
+    },
+    {
+      "id": "chapter-17",
+      "number": 17,
+      "sourceChapter": 17,
+      "title": "BÖLÜM 17 — AĞABEYİN SESİ",
+      "volume": 1,
+      "offset": 76651,
+      "mood": "umut",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "yeralti-sehri",
+      "anchor": "Doğu Kalesi'nin altındaki yeraltı şehrinde Kael, annesiyle birlikte eski arşivleri inceliyordu.",
+      "artAfter": true,
+      "previewQuote": "Doğu Kalesi'nin altındaki yeraltı şehrinde Kael, annesiyle birlikte eski arşivleri inceliyordu.",
+      "previewUnlock": 76772,
+      "images": [
+        {
+          "id": "agabeyin-sesi",
+          "src": "assets/images/agabeyin-sesi.webp",
+          "alt": "Kael ve annesi yeraltı şehrinin arşivlerinde.",
+          "width": 764,
+          "height": 508,
+          "anchor": "Doğu Kalesi'nin altındaki yeraltı şehrinde Kael, annesiyle birlikte eski arşivleri inceliyordu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 76772
+        }
+      ],
+      "galleryImage": {
+        "id": "agabeyin-sesi",
+        "src": "assets/images/agabeyin-sesi.webp",
+        "alt": "Kael ve annesi yeraltı şehrinin arşivlerinde.",
+        "width": 764,
+        "height": 508,
+        "anchor": "Doğu Kalesi'nin altındaki yeraltı şehrinde Kael, annesiyle birlikte eski arşivleri inceliyordu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 76772
+      }
+    },
+    {
+      "id": "chapter-18",
+      "number": 18,
+      "sourceChapter": 18,
+      "title": "BÖLÜM 18 — KAYIP TAPINAK",
+      "volume": 1,
+      "offset": 78941,
+      "mood": "gergin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "kuzey-tapinagi",
+      "anchor": "Kuzey geçidine ulaşmak için iki gün boyunca dağların arasından ilerlediler.",
+      "artAfter": true,
+      "previewQuote": "Kuzey geçidine ulaşmak için iki gün boyunca dağların arasından ilerlediler.",
+      "previewUnlock": 79042,
+      "images": [
+        {
+          "id": "kayip-tapinak",
+          "src": "assets/images/kayip-tapinak.webp",
+          "alt": "Kar ve kayalar arasında kuzeydeki kayıp tapınak.",
+          "width": 720,
+          "height": 358,
+          "anchor": "Kuzey geçidine ulaşmak için iki gün boyunca dağların arasından ilerlediler.",
+          "artAfter": true,
+          "placement": "full",
+          "unlock": 79042
+        }
+      ],
+      "galleryImage": {
+        "id": "kayip-tapinak",
+        "src": "assets/images/kayip-tapinak.webp",
+        "alt": "Kar ve kayalar arasında kuzeydeki kayıp tapınak.",
+        "width": 720,
+        "height": 358,
+        "anchor": "Kuzey geçidine ulaşmak için iki gün boyunca dağların arasından ilerlediler.",
+        "artAfter": true,
+        "placement": "full",
+        "unlock": 79042
+      }
+    },
+    {
+      "id": "chapter-19",
+      "number": 19,
+      "sourceChapter": 19,
+      "title": "BÖLÜM 19 — SON KAPININ SIRRI",
+      "volume": 1,
+      "offset": 81341,
+      "mood": "sakin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "kuzey-tapinagi",
+      "anchor": "Tapınağın içindeki hava ağırlaşmıştı.",
+      "artAfter": true,
+      "previewQuote": "Tapınağın içindeki hava ağırlaşmıştı.",
+      "previewUnlock": 81408,
+      "images": [
+        {
+          "id": "son-kapi",
+          "src": "assets/images/son-kapi.webp",
+          "alt": "Tapınaktaki Son Kapı ve yanan mühürleri.",
+          "width": 720,
+          "height": 358,
+          "anchor": "Tapınağın içindeki hava ağırlaşmıştı.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 81408
+        }
+      ],
+      "galleryImage": {
+        "id": "son-kapi",
+        "src": "assets/images/son-kapi.webp",
+        "alt": "Tapınaktaki Son Kapı ve yanan mühürleri.",
+        "width": 720,
+        "height": 358,
+        "anchor": "Tapınağın içindeki hava ağırlaşmıştı.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 81408
+      }
+    },
+    {
+      "id": "chapter-20",
+      "number": 20,
+      "sourceChapter": 20,
+      "title": "BÖLÜM 20 — EJDERHALARIN YURDU",
+      "volume": 1,
+      "offset": 83666,
+      "mood": "gizem",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "ejderha-yurdu",
+      "anchor": "Kapının ardında, daha önce hiçbir insanın görmediği bir dünya uzanıyordu.",
+      "artAfter": true,
+      "previewQuote": "Kapının ardında, daha önce hiçbir insanın görmediği bir dünya uzanıyordu.",
+      "previewUnlock": 83770,
+      "images": [
+        {
+          "id": "aethor-yurt",
+          "src": "assets/images/aethor-yurt.webp",
+          "alt": "Beyaz ejderha, dağların ötesindeki ejderha yurdunda.",
+          "width": 720,
+          "height": 358,
+          "anchor": "Kapının ardında, daha önce hiçbir insanın görmediği bir dünya uzanıyordu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 83770
+        }
+      ],
+      "galleryImage": {
+        "id": "aethor-yurt",
+        "src": "assets/images/aethor-yurt.webp",
+        "alt": "Beyaz ejderha, dağların ötesindeki ejderha yurdunda.",
+        "width": 720,
+        "height": 358,
+        "anchor": "Kapının ardında, daha önce hiçbir insanın görmediği bir dünya uzanıyordu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 83770
+      }
+    },
+    {
+      "id": "chapter-21",
+      "number": 21,
+      "sourceChapter": 21,
+      "title": "BÖLÜM 21 — İKİ DÜNYANIN KADERİ",
+      "volume": 1,
+      "offset": 86375,
+      "mood": "umut",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "ejderha-yurdu",
+      "anchor": "Sonra kanatlarını açarak karanlık gökyüzüne yükseldi.",
+      "artAfter": true,
+      "previewQuote": "Sonra kanatlarını açarak karanlık gökyüzüne yükseldi.",
+      "previewUnlock": 93480,
+      "images": [
+        {
+          "id": "iki-dunyanin-kaderi",
+          "src": "assets/images/iki-dunyanin-kaderi.webp",
+          "alt": "Bir ejderha iki dünyanın eşiğinde kanatlarını açar.",
+          "width": 720,
+          "height": 358,
+          "anchor": "Sonra kanatlarını açarak karanlık gökyüzüne yükseldi.",
+          "artAfter": true,
+          "placement": "full",
+          "unlock": 93480
+        }
+      ],
+      "galleryImage": {
+        "id": "iki-dunyanin-kaderi",
+        "src": "assets/images/iki-dunyanin-kaderi.webp",
+        "alt": "Bir ejderha iki dünyanın eşiğinde kanatlarını açar.",
+        "width": 720,
+        "height": 358,
+        "anchor": "Sonra kanatlarını açarak karanlık gökyüzüne yükseldi.",
+        "artAfter": true,
+        "placement": "full",
+        "unlock": 93480
+      }
+    },
+    {
+      "id": "chapter-22",
+      "number": 22,
+      "sourceChapter": 22,
+      "title": "BÖLÜM 22 — Kuzeydeki Eski İşaret",
+      "volume": 2,
+      "offset": 93622,
+      "mood": "gergin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "ravenhill",
+      "anchor": "Aethor, köyün dışındaki tepede bekliyordu. Beyaz pulları sabah ışığında parlıyor, gözleri uzak dağların ardındaki bir noktaya kilitleniyordu.",
+      "artAfter": true,
+      "previewQuote": "Aethor, köyün dışındaki tepede bekliyordu. Beyaz pulları sabah ışığında parlıyor, gözleri uzak dağların ardındaki bir noktaya kilitleniyordu.",
+      "previewUnlock": 94123,
+      "images": [
+        {
+          "id": "kuzey-isareti",
+          "src": "assets/images/kuzey-isareti.webp",
+          "alt": "Kael ve beyaz ejderha Aethor Ravenhill’de kül yağan sabahı karşılar.",
+          "width": 587,
+          "height": 440,
+          "anchor": "Aethor, köyün dışındaki tepede bekliyordu. Beyaz pulları sabah ışığında parlıyor, gözleri uzak dağların ardındaki bir noktaya kilitleniyordu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 94123
+        }
+      ],
+      "galleryImage": {
+        "id": "kuzey-isareti",
+        "src": "assets/images/kuzey-isareti.webp",
+        "alt": "Kael ve beyaz ejderha Aethor Ravenhill’de kül yağan sabahı karşılar.",
+        "width": 587,
+        "height": 440,
+        "anchor": "Aethor, köyün dışındaki tepede bekliyordu. Beyaz pulları sabah ışığında parlıyor, gözleri uzak dağların ardındaki bir noktaya kilitleniyordu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 94123
+      }
+    },
+    {
+      "id": "chapter-23",
+      "number": 23,
+      "sourceChapter": 23,
+      "title": "BÖLÜM 23 — Ejderhalardan Önce",
+      "volume": 2,
+      "offset": 95903,
+      "mood": "sakin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "kuzey-tapinagi",
+      "anchor": "Kuzey yolculuğu üç gün sürdü.",
+      "artAfter": true,
+      "previewQuote": "Kuzey yolculuğu üç gün sürdü.",
+      "previewUnlock": 95963,
+      "images": [
+        {
+          "id": "eski-koruyucular",
+          "src": "assets/images/eski-koruyucular.webp",
+          "alt": "Kuzey yolculuğunda karşılarına çıkan eski taşlar.",
+          "width": 588,
+          "height": 440,
+          "anchor": "Kuzey yolculuğu üç gün sürdü.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 95963
+        }
+      ],
+      "galleryImage": {
+        "id": "eski-koruyucular",
+        "src": "assets/images/eski-koruyucular.webp",
+        "alt": "Kuzey yolculuğunda karşılarına çıkan eski taşlar.",
+        "width": 588,
+        "height": 440,
+        "anchor": "Kuzey yolculuğu üç gün sürdü.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 95963
+      }
+    },
+    {
+      "id": "chapter-24",
+      "number": 24,
+      "sourceChapter": 24,
+      "title": "BÖLÜM 24 — Malrec'in Son Sözü",
+      "volume": 2,
+      "offset": 98308,
+      "mood": "gizem",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "valthera",
+      "anchor": "Aynı saatlerde Valthera'da, eski kalenin altındaki gözetim odasında Malrec sessizce oturuyordu.",
+      "artAfter": true,
+      "previewQuote": "Aynı saatlerde Valthera'da, eski kalenin altındaki gözetim odasında Malrec sessizce oturuyordu.",
+      "previewUnlock": 98434,
+      "images": [
+        {
+          "id": "malrec-son-soz",
+          "src": "assets/images/malrec-son-soz.webp",
+          "alt": "Malrec eski kalenin altındaki gözetim odasında.",
+          "width": 764,
+          "height": 508,
+          "anchor": "Aynı saatlerde Valthera'da, eski kalenin altındaki gözetim odasında Malrec sessizce oturuyordu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 98434
+        }
+      ],
+      "galleryImage": {
+        "id": "malrec-son-soz",
+        "src": "assets/images/malrec-son-soz.webp",
+        "alt": "Malrec eski kalenin altındaki gözetim odasında.",
+        "width": 764,
+        "height": 508,
+        "anchor": "Aynı saatlerde Valthera'da, eski kalenin altındaki gözetim odasında Malrec sessizce oturuyordu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 98434
+      }
+    },
+    {
+      "id": "chapter-25",
+      "number": 25,
+      "sourceChapter": 25,
+      "title": "BÖLÜM 25 — Kapının Ötesindeki Ses",
+      "volume": 2,
+      "offset": 100442,
+      "mood": "umut",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "son-kapi",
+      "anchor": "Kuzey vadisinde Kael, siyah taş kapının önünde durmuştu.",
+      "artAfter": true,
+      "previewQuote": "Kuzey vadisinde Kael, siyah taş kapının önünde durmuştu.",
+      "previewUnlock": 100533,
+      "images": [
+        {
+          "id": "kapinin-sesi",
+          "src": "assets/images/kapinin-sesi.webp",
+          "alt": "Kael siyah taş kapının önünde.",
+          "width": 587,
+          "height": 440,
+          "anchor": "Kuzey vadisinde Kael, siyah taş kapının önünde durmuştu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 100533
+        }
+      ],
+      "galleryImage": {
+        "id": "kapinin-sesi",
+        "src": "assets/images/kapinin-sesi.webp",
+        "alt": "Kael siyah taş kapının önünde.",
+        "width": 587,
+        "height": 440,
+        "anchor": "Kuzey vadisinde Kael, siyah taş kapının önünde durmuştu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 100533
+      }
+    },
+    {
+      "id": "chapter-26",
+      "number": 26,
+      "sourceChapter": 26,
+      "title": "BÖLÜM 26 — Nerath",
+      "volume": 2,
+      "offset": 102431,
+      "mood": "gergin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "son-kapi",
+      "anchor": "Kapının ötesindeki yer, hiçbirinin daha önce gördüğü bir dünyaya benzemiyordu.",
+      "artAfter": true,
+      "previewQuote": "Kapının ötesindeki yer, hiçbirinin daha önce gördüğü bir dünyaya benzemiyordu.",
+      "previewUnlock": 102528,
+      "images": [
+        {
+          "id": "nerath",
+          "src": "assets/images/nerath.webp",
+          "alt": "Kapının ötesinde karanlık ve ışık arasında Nerath’ın varlığı.",
+          "width": 587,
+          "height": 439,
+          "anchor": "Kapının ötesindeki yer, hiçbirinin daha önce gördüğü bir dünyaya benzemiyordu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 102528
+        }
+      ],
+      "galleryImage": {
+        "id": "nerath",
+        "src": "assets/images/nerath.webp",
+        "alt": "Kapının ötesinde karanlık ve ışık arasında Nerath’ın varlığı.",
+        "width": 587,
+        "height": 439,
+        "anchor": "Kapının ötesindeki yer, hiçbirinin daha önce gördüğü bir dünyaya benzemiyordu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 102528
+      }
+    },
+    {
+      "id": "chapter-27",
+      "number": 27,
+      "sourceChapter": 27,
+      "title": "BÖLÜM 27 — Üç Mührün Sonu",
+      "volume": 2,
+      "offset": 104721,
+      "mood": "sakin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "son-kapi",
+      "anchor": "Nerath'ın bulunduğu alanın merkezinde üç büyük taş yükseliyordu.",
+      "artAfter": true,
+      "previewQuote": "Nerath'ın bulunduğu alanın merkezinde üç büyük taş yükseliyordu.",
+      "previewUnlock": 104812,
+      "images": [
+        {
+          "id": "uc-muhur",
+          "src": "assets/images/uc-muhur.webp",
+          "alt": "Nerath’ın çevresinde yükselen üç eski taş.",
+          "width": 764,
+          "height": 508,
+          "anchor": "Nerath'ın bulunduğu alanın merkezinde üç büyük taş yükseliyordu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 104812
+        }
+      ],
+      "galleryImage": {
+        "id": "uc-muhur",
+        "src": "assets/images/uc-muhur.webp",
+        "alt": "Nerath’ın çevresinde yükselen üç eski taş.",
+        "width": 764,
+        "height": 508,
+        "anchor": "Nerath'ın bulunduğu alanın merkezinde üç büyük taş yükseliyordu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 104812
+      }
+    },
+    {
+      "id": "chapter-28",
+      "number": 28,
+      "sourceChapter": 28,
+      "title": "BÖLÜM 28 — Son Sınav",
+      "volume": 2,
+      "offset": 106810,
+      "mood": "gizem",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "son-kapi",
+      "anchor": "Nerath serbest kalmıştı. Fakat özgürlüğüne kavuşması, geçmişteki bütün sorunların bir anda çözüldüğü anlamına gelmiyordu.",
+      "artAfter": true,
+      "previewQuote": "Nerath serbest kalmıştı. Fakat özgürlüğüne kavuşması, geçmişteki bütün sorunların bir anda çözüldüğü anlamına gelmiyordu.",
+      "previewUnlock": 106953,
+      "images": [
+        {
+          "id": "son-sinav",
+          "src": "assets/images/son-sinav.webp",
+          "alt": "Son sınavda Kael, eski yeminlerin geride bıraktığı gerçekle yüzleşir.",
+          "width": 588,
+          "height": 439,
+          "anchor": "Nerath serbest kalmıştı. Fakat özgürlüğüne kavuşması, geçmişteki bütün sorunların bir anda çözüldüğü anlamına gelmiyordu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 106953
+        }
+      ],
+      "galleryImage": {
+        "id": "son-sinav",
+        "src": "assets/images/son-sinav.webp",
+        "alt": "Son sınavda Kael, eski yeminlerin geride bıraktığı gerçekle yüzleşir.",
+        "width": 588,
+        "height": 439,
+        "anchor": "Nerath serbest kalmıştı. Fakat özgürlüğüne kavuşması, geçmişteki bütün sorunların bir anda çözüldüğü anlamına gelmiyordu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 106953
+      }
+    },
+    {
+      "id": "chapter-29",
+      "number": 29,
+      "sourceChapter": 29,
+      "title": "BÖLÜM 29 — Eve Dönüş",
+      "volume": 2,
+      "offset": 109004,
+      "mood": "umut",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "ravenhill",
+      "anchor": "Ravenhill'e döndüklerinde köyün meydanında kalabalık bir topluluk onları bekliyordu.",
+      "artAfter": true,
+      "previewQuote": "Ravenhill'e döndüklerinde köyün meydanında kalabalık bir topluluk onları bekliyordu.",
+      "previewUnlock": 109110,
+      "images": [
+        {
+          "id": "eve-donus",
+          "src": "assets/images/eve-donus.webp",
+          "alt": "Kael ve yol arkadaşları Ravenhill’e döner.",
+          "width": 587,
+          "height": 439,
+          "anchor": "Ravenhill'e döndüklerinde köyün meydanında kalabalık bir topluluk onları bekliyordu.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 109110
+        }
+      ],
+      "galleryImage": {
+        "id": "eve-donus",
+        "src": "assets/images/eve-donus.webp",
+        "alt": "Kael ve yol arkadaşları Ravenhill’e döner.",
+        "width": 587,
+        "height": 439,
+        "anchor": "Ravenhill'e döndüklerinde köyün meydanında kalabalık bir topluluk onları bekliyordu.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 109110
+      }
+    },
+    {
+      "id": "chapter-30",
+      "number": 30,
+      "sourceChapter": 30,
+      "title": "BÖLÜM 30 — Küllerin Altındaki Ejderha",
+      "volume": 2,
+      "offset": 111003,
+      "mood": "gergin",
+      "effect": "cizgi",
+      "seal": "oath",
+      "vignettes": [
+        "moon",
+        "rings"
+      ],
+      "place": "ravenhill",
+      "anchor": "Aradan yıllar geçti.",
+      "artAfter": true,
+      "previewQuote": "Aradan yıllar geçti.",
+      "previewUnlock": 111062,
+      "images": [
+        {
+          "id": "yillar-sonra",
+          "src": "assets/images/yillar-sonra.webp",
+          "alt": "Yıllar sonra Ravenhill demirhanesi ve dağların üzerinde bir ejderha.",
+          "width": 764,
+          "height": 508,
+          "anchor": "Aradan yıllar geçti.",
+          "artAfter": true,
+          "placement": "inline",
+          "unlock": 111062
+        }
+      ],
+      "galleryImage": {
+        "id": "yillar-sonra",
+        "src": "assets/images/yillar-sonra.webp",
+        "alt": "Yıllar sonra Ravenhill demirhanesi ve dağların üzerinde bir ejderha.",
+        "width": 764,
+        "height": 508,
+        "anchor": "Aradan yıllar geçti.",
+        "artAfter": true,
+        "placement": "inline",
+        "unlock": 111062
+      }
+    }
+  ]
+}

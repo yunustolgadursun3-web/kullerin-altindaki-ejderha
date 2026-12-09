@@ -1,0 +1,211 @@
+#app .finale-entry,
+#app #book-finale button {
+  min-height: 2.75rem;
+  padding: .55rem .9rem;
+  border: 1px solid #b29362;
+  border-radius: .45rem;
+  background: #f3e7ce;
+  color: #4b3c26;
+  font: 600 .8rem/1.35 system-ui, sans-serif;
+  cursor: pointer;
+}
+#app .finale-entry { flex: none; margin-top: .85rem; }
+#app .finale-entry:hover,
+#app #book-finale button[aria-current="true"] { background: #274443; color: #fff2d8; border-color: #557d77; }
+#app #book-finale button:disabled { opacity: .52; cursor: default; }
+#app :is(.finale-entry, #book-finale button, #book-finale summary, #book-finale input, #book-finale textarea):focus-visible {
+  outline: 2px solid #8d622f;
+  outline-offset: 3px;
+}
+#app #book-finale {
+  position: fixed;
+  width: min(54rem, calc(100vw - 1.25rem));
+  max-height: calc(100dvh - 1.25rem);
+  box-sizing: border-box;
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #a88e5d;
+  border-radius: .85rem;
+  background: #f6efdf;
+  color: #2c3732;
+  box-shadow: 0 18px 65px #0c1b1db3;
+}
+#app #book-finale::backdrop { background: #0b181bba; backdrop-filter: blur(4px); }
+#app .finale-header {
+  display: flex;
+  gap: .75rem;
+  justify-content: space-between;
+  align-items: center;
+  padding: .85rem clamp(.9rem, 4vw, 1.8rem);
+  background: linear-gradient(115deg, #153233, #244947);
+  color: #f8ecd0;
+  border-bottom: 1px solid #ac8e59;
+}
+#app .finale-header h2 { margin: 0; font: 600 clamp(1.2rem, 4.6vw, 1.8rem)/1.24 Lora, Georgia, serif; }
+#app #book-finale .finale-close { width: 2.75rem; padding: 0; font-size: 1.35rem; }
+#app .finale-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .42rem;
+  padding: .75rem clamp(.75rem, 4vw, 1.8rem);
+  border-bottom: 1px solid #d9c9a9;
+}
+#app .finale-menu button { flex: 1 1 auto; padding-inline: .6rem; }
+#app .finale-content { padding: .9rem clamp(.75rem, 4vw, 1.8rem) 1.35rem; }
+#app .finale-content h3 { margin: 0 0 .75rem; color: #324e47; font: 600 1.25rem/1.4 Lora, Georgia, serif; }
+#app .finale-compare-art {
+  --before-width: 50%;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+  border: 1px solid #947c52;
+  border-radius: .45rem;
+  background: #304c53;
+}
+#app .finale-compare-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#app .finale-before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--before-width)) 0 0); }
+#app .finale-divider {
+  position: absolute;
+  inset: 0 auto 0 var(--before-width);
+  width: 2px;
+  background: #fff1c6;
+  box-shadow: 0 0 8px #1b2d2c;
+  pointer-events: none;
+}
+#app .finale-range {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: .15rem;
+  margin-top: .4rem;
+  color: #634e33;
+  font: 600 .7rem/1.4 system-ui, sans-serif;
+}
+#app .finale-range input { grid-column: 1 / -1; width: 100%; min-height: 44px; margin: 0; accent-color: #3c6660; }
+#app .finale-range span:last-child { text-align: right; }
+#app .finale-letter { margin-top: .65rem; border: 1px solid #bfaa82; border-radius: .45rem; background: #fbf2df; }
+#app .finale-letter summary { padding: .8rem .95rem; color: #38524b; cursor: pointer; font: 600 .92rem/1.4 Lora, Georgia, serif; }
+#app .finale-letter-paper {
+  padding: .9rem clamp(.8rem, 4vw, 1.45rem) 1.1rem;
+  border-top: 1px solid #d7c19a;
+  color: #4f4232;
+  font: 400 .93rem/1.75 Lora, Georgia, serif;
+}
+#app .finale-letter-paper img { float: right; width: min(40%, 14rem); height: auto; margin: 0 0 .65rem .9rem; border-radius: .3rem; }
+#app .finale-letter-paper::after { display: block; clear: both; content: ''; }
+#app .finale-letter-paper p { margin: 0 0 .75rem; }
+#app .finale-letter-paper .finale-signature { margin: 0; color: #633e35; font-style: italic; }
+#app .finale-album-frame { padding: .6rem; margin: 0; border: 1px solid #bdab85; border-radius: .45rem; background: #fbf3e3; }
+#app .finale-album-frame img { display: block; width: 100%; height: min(48dvh, 27rem); object-fit: contain; border-radius: .3rem; background: #213738; }
+#app .finale-album-frame figcaption { padding: .7rem .2rem .1rem; color: #355249; font: 500 .9rem/1.5 Lora, Georgia, serif; }
+#app .finale-album-frame p { margin: .25rem 0; color: #635746; font-size: .8rem; }
+#app .finale-album-controls { display: flex; gap: .6rem; justify-content: space-between; align-items: center; margin-top: .65rem; }
+#app .finale-album-controls output { font: 600 .78rem/1.4 system-ui, sans-serif; white-space: nowrap; }
+#app .finale-reply { clear: both; margin-top: 1rem; border-top: 1px solid #d7c19a; }
+#app .finale-reply > summary { padding-inline: 0; }
+#app .finale-reply-form { display: grid; gap: .45rem; }
+#app .finale-reply-form label { font-weight: 600; }
+#app .finale-reply-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: .6rem;
+  border: 1px solid #a88e5d;
+  border-radius: .4rem;
+  background: #fff9ec;
+  color: #4f4232;
+  font: inherit;
+  resize: vertical;
+}
+#app .finale-reply-form button { justify-self: start; }
+#app .finale-reply-form p { margin: 0; font: 400 .8rem/1.5 system-ui, sans-serif; }
+#app .finale-reply-status { color: #38524b; }
+#app .finale-reply-status:empty { display: none; }
+#app .finale-newspaper {
+  padding: clamp(.75rem, 3vw, 1.45rem);
+  border: 1px solid #bea87b;
+  background: #fff8e8;
+  color: #423827;
+  font: 400 .94rem/1.6 Lora, Georgia, serif;
+}
+#app .finale-newspaper-head {
+  padding: .55rem 0 .6rem;
+  border-block: 4px double #566151;
+  text-align: center;
+}
+#app .finale-newspaper-head h3 {
+  margin: 0;
+  font-size: clamp(1.45rem, 6vw, 3rem);
+  line-height: 1.15;
+}
+#app .finale-newspaper-head p {
+  margin: .45rem 0 0;
+  font: 600 .72rem/1.4 system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+#app .finale-newspaper h4 { margin: 0 0 .25rem; color: #31483e; font-size: 1.1rem; }
+#app .finale-newspaper p { margin-block-end: 0; }
+#app .finale-newspaper-lead { margin-top: .85rem; }
+#app .finale-newspaper-lead h4 { font-size: clamp(1.2rem, 4vw, 1.5rem); }
+#app .finale-newspaper-lead figure { margin: .8rem 0; }
+#app .finale-newspaper-lead img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 17rem;
+  object-fit: cover;
+  object-position: center 60%;
+}
+#app .finale-newspaper-lead figcaption { margin-top: .2rem; font-size: .78rem; font-style: italic; }
+#app .finale-newspaper-briefs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding-top: .7rem;
+  border-top: 1px solid #8c7d60;
+}
+#app .finale-quiz-body {
+  padding: clamp(.8rem, 3vw, 1.35rem);
+  border: 1px solid #c7b48e;
+  border-radius: .55rem;
+  background: #fff8e9;
+  color: #393a30;
+  font: 400 .92rem/1.55 Lora, Georgia, serif;
+}
+#app .finale-quiz-body > p { margin: 0 0 .65rem; }
+#app .finale-quiz-step { color: #55685b; font: 650 .76rem/1.4 system-ui, sans-serif; }
+#app .finale-quiz-body fieldset { display: grid; gap: .4rem; min-width: 0; padding: 0; margin: 0; border: 0; }
+#app .finale-quiz-body legend { padding: 0; margin-bottom: .65rem; color: #304940; font-weight: 650; }
+#app .finale-quiz-body label {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+  padding: .48rem .65rem;
+  border: 1px solid #c5b390;
+  border-radius: .4rem;
+  background: #fffdf2;
+  cursor: pointer;
+}
+#app .finale-quiz-body input { flex: none; margin: 0; accent-color: #386451; }
+#app .finale-quiz-body label:has(:checked) { border-color: #62836c; background: #e7efdd; }
+#app .finale-quiz-body label[data-answer="correct"] { border-color: #62836c; background: #e2efda; }
+#app .finale-quiz-body label[data-answer="wrong"] { border-color: #bc8a82; background: #fae4dd; }
+#app .finale-quiz-body fieldset:disabled label { cursor: default; }
+#app .finale-quiz-feedback:not(:empty) {
+  margin-top: .65rem;
+  padding: .55rem .75rem;
+  border-inline-start: 3px solid #8aa689;
+  background: #eff2df;
+}
+#app .finale-quiz-feedback blockquote { margin: .25rem 0 0; font-style: italic; }
+#app .finale-quiz-controls { display: flex; justify-content: flex-end; margin-top: .75rem; }
+#app .finale-quiz-score { margin: 0; color: #304940; font-size: clamp(1.2rem, 4vw, 1.65rem); }
+#app .finale-quiz-review { display: grid; gap: .55rem; margin: .85rem 0; padding-inline-start: 1.35rem; }
+#app .finale-quiz-review li { padding: .55rem .65rem; border: 1px solid #d6c6a4; border-radius: .4rem; }
+#app .finale-quiz-review p { margin: .2rem 0 .4rem; color: #4c604e; }
+@media (max-width: 450px) {
+  #app .finale-menu button { flex-basis: 40%; }
+  #app .finale-newspaper-briefs { grid-template-columns: 1fr; }
+}

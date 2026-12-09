@@ -1,0 +1,472 @@
+/* Gümüş Yılanın Gelini. Reader geometry stays in the shared styles. */
+#app { --edition-ink:#172b28; --edition-gold:#c3d7d0; --edition-copper:#a27c45; --edition-paper:#eeece0; }
+#app #cover-view::before { background:radial-gradient(ellipse at 75% 12%,#c19b6733,transparent 62%); }
+#app #cover-view::after { background:transparent; }
+#app #cover-view .cover-explore,#app #cover-view .cover-inspect,#app #cover-view .cover-map,#app #cover-view .cover-audio-button {
+  color:#e3e8db!important; background:#162b27!important; border-color:#aa8a596b!important;
+}
+#app #cover-view .session-clock { background:#142a3a; color:#d6c7ad; }
+#app #cover-view {
+  background:radial-gradient(ellipse at 14% 35%,#b782412b,transparent 45%),
+    linear-gradient(110deg,#071412e8 0%,#102925b8 48%,#081714ed 100%);
+  color:#eee5d5;
+}
+#app #cover-view .cover-environment { opacity:.48; }
+#app #cover-view .cover-environment img { object-position:48% 50%; }
+#app #cover-view .cover-vignette {
+  background:linear-gradient(90deg,#07101933,transparent 42%,#08121cd4),
+    radial-gradient(ellipse at 42% 48%,transparent 24%,#040912a6);
+}
+#app #cover-view .cover-content { position:relative; }
+#app #cover-view #cover-title {
+  max-width:22ch; font-size:clamp(2rem,3.35vw,3.6rem); line-height:1.1;
+  color:#eff1e5; letter-spacing:.025em; text-shadow:0 2px 1px #010609,0 8px 36px #05070dc7;
+}
+#app #cover-view .cover-kicker { color:#bfcbc0; letter-spacing:.12em; line-height:1.55; }
+#app #cover-view .cover-summary { color:#d7cbbc; }
+#app #cover-view .cover-art {
+  border-color:#a7beb1; background:#0d1c19;
+  box-shadow:0 30px 48px #0009,5px 3px 0 #bc945739,0 0 0 1px #caa87265;
+}
+#app #cover-view .cover-art::before {
+  background:repeating-linear-gradient(0deg,transparent 0 32px,#c29a6270 33px 35px,transparent 36px 58px),
+    linear-gradient(90deg,#07121d,#244257 48%,#07111b);
+}
+#app #cover-view .cover-print-title { color:#ecd8a7; line-height:1.17; text-shadow:0 2px 8px #000; }
+#app #cover-view .cover-brand,#app #cover-view .cover-edition { color:#c2ae8e; }
+#app #cover-view .cover-file-card { border-color:#b3905e61; background:#0e1c29cc; }
+#app #cover-view .cover-file-tab { color:#d5b37c; }
+#app #cover-view .cover-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; align-items:stretch; }
+#app #cover-view .cover-actions .start-button { grid-column:1/-1; }
+#app #cover-view .start-button {
+  background:linear-gradient(135deg,#d3ded1,#9ebcaf); border-color:#e0e8de; color:#142623;
+  box-shadow:0 7px 22px #0005,inset 0 1px #fff5;
+}
+#app #cover-view .chapters-button,#app #cover-view .continue-button,#app #cover-view .cover-library-button { color:#e7d4b2; border-color:#9c794e8c; background:#162b27d9; }
+#app .chapter-kicker { letter-spacing:.14em; }
+#app .chapter-rule { color:var(--edition-copper); }
+#app .book-page .art-illustration { border-color:#8b6c4b70; box-shadow:0 5px 17px #19140d2b; }
+@media (max-width:819px) {
+  #app #cover-view { padding-top:max(4.6rem,calc(env(safe-area-inset-top) + 4rem)); padding-bottom:max(1.25rem,env(safe-area-inset-bottom)); }
+  #app #cover-view .cover-environment img { object-position:54% 44%; }
+  #app #cover-view .cover-art { height:clamp(180px,24dvh,230px); margin:.5rem auto 0; }
+  #app #cover-view #cover-title { max-width:18ch; margin-inline:auto; font-size:clamp(1.75rem,7vw,2.5rem); }
+  #app #cover-view .cover-content { width:100%; padding-inline:clamp(.8rem,4vw,1.6rem); }
+  #app #cover-view .cover-kicker { font-size:.7rem; }
+  #app #cover-view .cover-summary { max-width:34ch; margin-block:.55rem; font-size:.9rem; }
+  #app #cover-view .cover-context { margin-block:.6rem; }
+  #app #cover-view .cover-actions { display:grid; grid-template-columns:1fr 1fr; gap:.5rem; }
+  #app #cover-view .cover-actions .start-button { grid-column:1/-1; }
+  #app #cover-view .cover-actions button { min-width:0; min-height:46px; padding:.7rem .65rem; }
+  #app #cover-view .cover-actions .chapters-button { justify-content:center; font-size:.8rem; }
+  #app #cover-view .cover-vignette { background:linear-gradient(0deg,#07111cee,transparent 90%); }
+}
+@media (prefers-reduced-motion:reduce) { #app #cover-view .cover-environment img,#app #cover-view .cover-art { animation:none; } }
+#app .cover-navigation-hint { max-width:48ch; margin:.75rem 0 0; color:#cbbda5; font:.78rem/1.55 system-ui,sans-serif; }
+@media (min-width:820px) { #app #cover-view { align-content:start; } }
+#app .world-head-actions { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; justify-content:flex-end; }
+#app .world-head-actions button { min-width:44px; min-height:44px; }
+#app .world-head-actions .world-home { margin:0; padding:.5rem .65rem; }
+#app .letter-navigation { display:grid; grid-template-columns:1fr 1fr; gap:.45rem; padding-top:.8rem; margin-top:.8rem; border-top:1px solid #8b6c4b50; }
+#app .letter-navigation p { grid-column:1/-1; margin:0 0 .3rem; font:.77rem/1.5 system-ui,sans-serif; }
+#app .letter-navigation button { min-height:44px; padding:.45rem; border:1px solid #8b6c4b80; border-radius:.35rem; color:inherit; background:#a0794521; font:600 .75rem/1.3 system-ui,sans-serif; cursor:pointer; }
+@media (max-width:600px) { #app .cover-navigation-hint { margin-inline:auto; } #app .world-head-actions { gap:.25rem; } }
+
+/* Atlas 5: compact controls and focused inspection. */
+#app #world-dialog .atlas-heading { padding:.5rem .7rem; margin:0 0 .5rem; }
+#app #world-dialog .atlas-heading h3 { margin:.2rem 0; font-size:1.05rem; }
+#app #world-dialog .atlas-place-picker { display:flex; align-items:center; gap:.6rem; margin-top:.4rem; }
+#app #world-dialog .atlas-place-picker select { flex:1; min-width:0; min-height:44px; }
+#app #world-dialog .atlas-tools { display:flex; flex-wrap:wrap; align-items:center; gap:.35rem; margin-top:.4rem; padding:.4rem; background:linear-gradient(115deg,#1b3931,#182724); border:1px solid #b3906259; border-radius:.4rem; }
+#app #world-dialog .atlas-tools .atlas-zoom-group { display:flex; gap:.25rem; flex:none; }
+#app #world-dialog .atlas-tools button { margin:0; min-width:44px; min-height:44px; padding:.4rem .6rem; font-size:.76rem; }
+#app #world-dialog .atlas-tools output { margin-left:auto; padding:0 .25rem; color:#f1d7a4; font:.75rem system-ui,sans-serif; }
+#app #world-dialog .atlas-tools [data-zoom="reset"] svg { display:none; }
+#app #world-dialog .atlas-control-panel { margin:.5rem 0; border:1px solid #ac895960; border-radius:.4rem; background:#a3814910; }
+#app #world-dialog .atlas-control-panel>summary { min-height:44px; padding:.7rem; box-sizing:border-box; cursor:pointer; color:var(--ink); font:600 .76rem/1.4 system-ui,sans-serif; }
+#app #world-dialog .atlas-control-panel>*:not(summary) { margin:.5rem; max-width:calc(100% - 1rem); }
+#app #world-dialog .atlas-control-panel input[type="range"] { width:calc(100% - 1rem); min-height:44px; }
+#app #world-dialog .atlas-control-panel .atlas-atmosphere { display:flex; align-items:center; gap:.6rem; }
+#app #world-dialog .atlas-atmosphere select { min-height:44px; min-width:0; flex:1; }
+#app #world-dialog .atlas-illustrated { border:3px double #a8bfb0; box-shadow:0 6px 18px #21101a24,inset 0 0 0 1px #e5cf9a60; }
+#app #world-dialog .atlas-pin[data-highlight="true"] .atlas-marker { color:#fff3cf; border-color:#ffe0a0; box-shadow:0 0 0 3px #d6ae6659,0 3px 9px #0006; }
+#app #world-dialog .world-tabs .world-button { min-height:44px; border-radius:.35rem; }
+#app #world-dialog.atlas-focus-mode { width:100vw; max-width:none; height:100dvh; max-height:none; margin:0; border-radius:0; box-sizing:border-box; padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+#app #world-dialog.atlas-focus-mode :is(.world-tabs,.world-category-jump,.world-nav-note,.atlas-heading,.atlas-detail-slot,.atlas-control-panel,.atlas-legend,.atlas-dossier-jump,.atlas-notes,.manuscript-corner) { display:none!important; }
+#app #world-dialog.atlas-focus-mode .world-content { min-height:0; padding:.45rem; overflow:hidden; }
+#app #world-dialog.atlas-focus-mode :is(.atlas-workspace,.atlas-canvas,.atlas-sheet) { display:flex; flex-direction:column; width:100%; max-width:none; height:100%; min-height:0; margin:0; gap:0; }
+#app #world-dialog.atlas-focus-mode .world-map { flex:1; min-height:0; width:100%; height:auto; aspect-ratio:auto!important; }
+#app #world-dialog.atlas-focus-mode .world-map-plane { inset:auto 0; top:50%; height:auto; aspect-ratio:3/2; translate:0 -50%; }
+#app #world-dialog.atlas-focus-mode .atlas-tools { flex:none; }
+#app #world-dialog .atlas-sheet[data-lens="true"] .world-map { cursor:grab; }
+@media (max-width:600px) {
+  #app #world-dialog { width:100vw; max-width:none; height:100dvh; max-height:none; margin:0; border-radius:0; padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); box-sizing:border-box; }
+  #app #world-dialog .world-head { min-height:52px; padding:.25rem .5rem; }
+  #app #world-dialog .world-brand small { display:none; }
+  #app #world-dialog .world-brand strong { font-size:.8rem; margin:0; }
+  #app #world-dialog .world-head-actions button { padding:.35rem .5rem; }
+  #app #world-dialog .world-category-jump { padding:.2rem .5rem; }
+  #app #world-dialog .world-category-jump>span { display:none; }
+  #app #world-dialog .world-nav-note { display:none; }
+  #app #world-dialog .world-content { padding:.5rem; scrollbar-gutter:auto; }
+  #app #world-dialog .atlas-heading { padding:.4rem .55rem; }
+  #app #world-dialog .atlas-heading>small,#app #world-dialog .atlas-heading>.hub-hint { display:none; }
+  #app #world-dialog .atlas-heading h3 { font-size:.9rem; }
+  #app #world-dialog .atlas-place-picker { margin-top:.3rem; }
+  #app #world-dialog .atlas-place-picker>span { display:none; }
+  #app #world-dialog .atlas-place-picker select,#app #world-dialog .atlas-atmosphere select { font-size:16px; }
+  #app #world-dialog .atlas-workspace { gap:.6rem; }
+  #app #world-dialog .atlas-control-panel>summary { font-size:.72rem; }
+}
+
+/* Lightweight compositing keeps the same paper, artwork and page-turn design. */
+#app .physical-turn * { animation:none!important; transition:none!important; }
+#app .world-content :is(.world-card,.world-chapter-card) { content-visibility:auto; contain-intrinsic-size:auto 420px; }
+#app[data-performance-lite="true"] :is(.cover-environment img,.cover-art,.cover-content > *,.reading-room-light,.royal-map-weather,.chapter-arrive) {
+  animation:none!important;
+  will-change:auto;
+}
+#app[data-performance-lite="true"] #cover-view::before,
+#app[data-performance-lite="true"] .cover-vignette::before { animation:none!important; }
+#app[data-performance-lite="true"] .cover-vignette::after { display:none; }
+#app[data-performance-lite="true"] :is(.cover-topbar,.reader-header,.reader-footer,.settings-panel,.music-panel,.world-dialog,.narrator-player,.floating-audio-button),
+#app[data-performance-lite="true"] dialog::backdrop {
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+}
+#app[data-performance-lite="true"] :is(.reading-room-light,.reader-view .book-shell) { filter:none!important; }
+#app[data-performance-lite="true"] .book-shell { box-shadow:0 5px 14px #0005; }
+#app[data-performance-lite="true"] .book-page[data-page-type="text"] { background-image:none; }
+
+/* Silver moonlight and worn red oath thread frame the book's printed art. */
+#app #cover-view .cover-environment { opacity:.62; }
+#app #cover-view .cover-vignette { background:linear-gradient(90deg,#071713ee 0%,#091b1588 48%,#07171343 68%,#0717139e 100%),radial-gradient(ellipse at 65% 34%,#b3ded027,transparent 50%); }
+#app #cover-view .cover-art::before { background:repeating-linear-gradient(0deg,transparent 0 31px,#b2c8b16e 32px 34px,transparent 35px 57px),linear-gradient(90deg,#101a17,#365247 42%,#141e1b); }
+#app #cover-view .cover-art { box-shadow:0 26px 38px #020805a0, 5px 2px 0 #79918364,0 0 0 1px #becdb580; }
+#app #cover-view .cover-print-title { color:#eff3e7; }
+#app #cover-view .cover-file-card { border-color:#8ca49975; background:#142a25de; }
+#app #cover-view .cover-file-tab,#app #cover-view .cover-kicker { color:#c5d5c8; }
+#app #cover-view .cover-actions { grid-template-columns:repeat(2,minmax(0,1fr)); }
+#app #cover-view .cover-actions .start-button { grid-column:1; }
+#app .chapter-opening .chapter-rule { color:#906460; }
+#app .chapter-opening .chapter-rule::after { content:'☾'; margin-left:.4em; color:inherit; }
+#app #world-dialog :is(.world-head,.world-tabs,.world-brand,.atlas-heading,.world-nav-note) { background:linear-gradient(120deg,#203a32,#132721); color:#e2e9dd; border-color:#7a9788; }
+#app #world-dialog .atlas-marker { background:linear-gradient(145deg,#47675a,#213e34); color:#eaf4e6; border-color:#b5cabc; }
+@media (max-width:819px) {
+  #app #cover-view .cover-vignette { background:linear-gradient(0deg,#071713f0 5%,#122f2460 80%); }
+  #app #cover-view .cover-content { padding-inline:.65rem; }
+}
+
+/* Green woodland timer, shared by the cover and reader. */
+@media (max-width: 819px) {
+  #app #cover-view {
+    padding-top: max(5.6rem, calc(env(safe-area-inset-top) + 5rem));
+  }
+}
+#app .session-clock,
+#app #cover-view .session-clock,
+#app .reader-header .session-clock {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  width: 11rem;
+  min-height: 3.2rem;
+  box-sizing: border-box;
+  padding: .45rem 4.2rem .45rem .8rem;
+  overflow: hidden;
+  border: 1px solid #8cb97c80;
+  border-radius: .9rem;
+  background: linear-gradient(110deg, #0a241b, #173d25);
+  color: #f1f7e8;
+  box-shadow: 0 .3rem .9rem #020e0a40, inset 0 1px #d7f1c720;
+  text-shadow: 0 1px 3px #04160d;
+}
+#app .session-clock::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 9.8rem;
+  background: url('./assets/images/reading-rabbit.webp') right center / 100% 100% no-repeat;
+  mask-image: linear-gradient(90deg, transparent, #000 42%);
+  pointer-events: none;
+}
+#app .session-clock-copy {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: .15rem;
+  min-width: 0;
+}
+#app .session-clock-label {
+  color: #b9d3ad;
+  font: 500 .75rem/1.1 system-ui, sans-serif;
+  letter-spacing: .025em;
+}
+#app .session-clock-value {
+  color: #f1f7e8;
+  font: 600 1.15rem/1.1 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .045em;
+}
+@media (max-width: 620px) {
+  #app .reader-header .session-clock {
+    flex-basis: 100%;
+    width: 100%;
+    min-height: 2.7rem;
+    margin-bottom: .2rem;
+    padding: .35rem 4.2rem .35rem .75rem;
+    border: 1px solid #8cb97c80;
+    border-radius: .75rem;
+  }
+  #app .reader-header .session-clock-copy {
+    display: flex;
+    align-items: baseline;
+    gap: .65rem;
+  }
+  #app .reader-header .session-clock::before {
+    width: 8.1rem;
+  }
+}
+@media (max-width: 430px) {
+  #app #cover-view .session-clock {
+    width: 10rem;
+    min-height: 3rem;
+    padding: .4rem 3.5rem .4rem .7rem;
+  }
+  #app #cover-view .session-clock::before {
+    width: 9.5rem;
+  }
+}
+
+/* The rabbit follows the reader through fifty-page stages. */
+#app .reader-header .session-clock {
+  width: clamp(19rem, 34vw, 31rem);
+  min-height: 3.65rem;
+  gap: .65rem;
+  padding: .3rem .65rem;
+}
+#app .reader-header .session-clock::before { display: none; }
+#app .reader-header .session-clock-copy {
+  display: grid;
+  flex: 0 0 auto;
+  min-width: 4.5rem;
+  gap: .15rem;
+}
+#app .reading-route {
+  display: block;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 2.85rem;
+  color: #c4d9b5;
+}
+#app .reading-route-map {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 2.05rem;
+}
+#app .reading-route-road {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+#app .reading-route-road > path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+#app .reading-route-base { stroke: #476a48; stroke-width: 5px; }
+#app .reading-route-fill {
+  stroke: #c5d49b;
+  stroke-width: 2.4px;
+  stroke-dasharray: 100 100;
+  stroke-dashoffset: 100;
+  transition: stroke-dashoffset 900ms ease;
+}
+#app .reading-route-arrows {
+  fill: none;
+  stroke: #e4dca6;
+  stroke-width: .8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: .75;
+}
+#app .reading-route-stop,
+#app .reading-route-runner {
+  position: absolute;
+  display: block;
+  width: 1.2rem;
+  height: 1.2rem;
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 1px solid #89aa75;
+  border-radius: 50%;
+  background: #163c29;
+  transform: translate(-50%, -50%);
+}
+#app .reading-route-stop { color: #a8bf91; box-shadow: 0 1px 3px #04170c; }
+#app .reading-route-stop[data-revealed="true"] { border-color: #d6d5a0; }
+#app .reading-route-stop img,
+#app .reading-route-stop svg,
+#app .reading-route-runner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#app .reading-route-stop svg { padding: .1rem; box-sizing: border-box; }
+#app .reading-route-landscape {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: url('./assets/images/ejderha-atlas-480.webp') center / 700% auto;
+  filter: saturate(.65);
+}
+#app .reading-route-runner {
+  z-index: 2;
+  width: 1.65rem;
+  height: 1.65rem;
+  border: 1.5px solid #e3e6b4;
+  box-shadow: 0 0 0 2px #abc37d25, 0 2px 6px #020e08a0;
+  transition: left 900ms cubic-bezier(.2,.65,.3,1), top 900ms cubic-bezier(.2,.65,.3,1);
+}
+#app .reading-route-runner img { object-position: 91% center; }
+#app .reading-route-heart {
+  position: absolute;
+  z-index: 3;
+  color: #ffd1de;
+  font: 1.1rem/1 Georgia, serif;
+  text-shadow: 0 1px 5px #0f1e11;
+  transform: translate(-180%, -103%);
+  pointer-events: none;
+}
+#app .reading-route-range {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .35rem;
+  padding-inline: .1rem;
+  font: 500 .6875rem/1 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: #b4c8a6;
+}
+#app .reading-route-caption {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #d4e1c4;
+}
+#app .route-reset .reading-route-runner,
+#app .route-reset .reading-route-fill,
+#app .reading-route[data-motion="off"] .reading-route-runner,
+#app .reading-route[data-motion="off"] .reading-route-fill { transition: none; }
+@media (max-width: 620px) {
+  #app .reader-header .session-clock { width: 100%; flex-basis: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #app .reading-route-runner,
+  #app .reading-route-fill { transition: none; }
+}
+
+#app .art-illustration[data-chapter-art]:has(> img[src*="/dahi-bolum-"]) {
+  align-self: center;
+  width: min(100%, 52dvh);
+  aspect-ratio: 1;
+}
+#app .art-illustration[data-chapter-art] > img[src*="/dahi-bolum-"] {
+  aspect-ratio: 1;
+}
+@media (max-width: 620px) and (max-height: 500px) {
+  #app .art-illustration[data-chapter-art]:has(> img[src*="/dahi-bolum-"]) {
+    width: min(100%, 36dvh);
+  }
+}
+
+#app .scene-seal-trigger {
+  position: absolute;
+  inset: .38rem auto auto .38rem;
+  z-index: 6;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #fbe9bd;
+  font: 1rem/1 Georgia, serif;
+  isolation: isolate;
+  visibility: hidden;
+  cursor: pointer;
+}
+#app .illustration-image.is-loaded ~ .scene-seal-trigger { visibility: visible; }
+#app .scene-seal-trigger::before {
+  position: absolute;
+  inset: .36rem;
+  z-index: -1;
+  content: '';
+  border: 1px solid #e6cc96;
+  border-radius: 50%;
+  background: #1b2c29e8;
+  box-shadow: inset 0 0 0 3px #bc99532a, 0 2px 5px #101a16a0;
+}
+#app .scene-seal-trigger:is(:hover,:focus-visible)::before { background: #514632; }
+#app .scene-seal-trigger:focus-visible { outline: 2px solid #fff2ca; outline-offset: -1px; border-radius: 50%; }
+#app #scene-seal {
+  position: fixed;
+  width: min(27rem, calc(100vw - 1.5rem));
+  max-height: calc(100dvh - 1.5rem);
+  box-sizing: border-box;
+  margin: auto;
+  padding: 1.6rem clamp(1.15rem, 5vw, 2.25rem) 1.5rem;
+  overflow: auto;
+  border: 1px solid #a78b5e;
+  border-radius: .55rem;
+  background: radial-gradient(ellipse at top, #fff6df, #f1e6cf 80%);
+  color: #47392a;
+  box-shadow: 0 14px 45px #0d141758;
+  text-align: center;
+}
+#app #scene-seal::backdrop { background: #111b1caa; }
+#app .scene-seal-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 2.5rem;
+  aspect-ratio: 1;
+  border: 1px solid #9e8455;
+  border-radius: 50%;
+  color: #896837;
+}
+#app #scene-seal h2 { margin: .7rem 0; color: #67512e; font: 500 1.42rem/1.3 Lora, Georgia, serif; }
+#app #scene-seal blockquote { margin: .8rem 0; font: italic .96rem/1.68 Lora, Georgia, serif; }
+#app .scene-seal-chapter { margin: .75rem 0 1rem; color: #745e3a; font: 600 .65rem/1.5 system-ui, sans-serif; }
+#app .scene-seal-close, #app .scene-seal-return {
+  min-height: 2.75rem;
+  border: 1px solid #ae966c;
+  border-radius: 1.5rem;
+  background: #fbefd7;
+  color: #654b27;
+  cursor: pointer;
+}
+#app .scene-seal-close {
+  position: absolute;
+  top: .5rem;
+  right: .5rem;
+  width: 2.75rem;
+  padding: 0;
+  font: 1.45rem/1 system-ui, sans-serif;
+}
+#app .scene-seal-return { padding: .55rem 1rem; font: 500 .75rem/1.3 system-ui, sans-serif; }
+
+#app #cover-view .cover-art {
+  animation: none;
+  transform: none;
+}
+#app .private-desk-header img,
+#app .world-character-grid .portrait-card:is(:hover, :focus-within) > img { transform: none; }
+#app .flat-world-image { display: block; width: 100%; height: auto; max-height: 60dvh; object-fit: contain; border-radius: .3rem; }

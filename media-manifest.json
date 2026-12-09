@@ -1,0 +1,2572 @@
+{
+  "storyId": "kullerin-altindaki-ejderha",
+  "assets": [
+    {
+      "id": "cinzel.woff2",
+      "src": "assets/fonts/cinzel.woff2",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "font",
+      "sha256": "a5779eb98b5046090f99169b529743e356b452909295ad7db4cb70011e0425e0"
+    },
+    {
+      "id": "lora-italic.woff2",
+      "src": "assets/fonts/lora-italic.woff2",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "font",
+      "sha256": "3bb65e234cd07a69127592cafd08ce4242a1a4ace24dcc4c466881693fc74867"
+    },
+    {
+      "id": "lora.woff2",
+      "src": "assets/fonts/lora.woff2",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "font",
+      "sha256": "525551030c504c0eb42d71b48ce10027e4431bd405d6cd04c468a535ce8d961b"
+    },
+    {
+      "id": "aethor-yurt-480.webp",
+      "src": "assets/images/aethor-yurt-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "82244a53bbb3a563ecc779177ed1395152334f1360628d9e9dcb8676289214bf"
+    },
+    {
+      "id": "aethor-yurt.webp",
+      "src": "assets/images/aethor-yurt.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "337e4a60995a4dcff68f0444192920c38f84b8a0a70448bae692ec8bb5a59a66"
+    },
+    {
+      "id": "agabeyin-sesi-480.webp",
+      "src": "assets/images/agabeyin-sesi-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "5eb13dbd86634ebb029c923e720cef6de227697cfaa8954ef734ec70e6efb3df"
+    },
+    {
+      "id": "agabeyin-sesi.webp",
+      "src": "assets/images/agabeyin-sesi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "159c279b54b97c71824510d6ec83f8d6407f2ae74556cd5172dc7615b86ce4a5"
+    },
+    {
+      "id": "book-sigil.svg",
+      "src": "assets/images/book-sigil.svg",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "486d7e112fe2a2d2d7378b7851f601f2b91b80b1901542edbb21f6bb51c1ff6f"
+    },
+    {
+      "id": "aethor-yurt.webp",
+      "src": "assets/images/detail/aethor-yurt.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "337e4a60995a4dcff68f0444192920c38f84b8a0a70448bae692ec8bb5a59a66"
+    },
+    {
+      "id": "agabeyin-sesi.webp",
+      "src": "assets/images/detail/agabeyin-sesi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "159c279b54b97c71824510d6ec83f8d6407f2ae74556cd5172dc7615b86ce4a5"
+    },
+    {
+      "id": "dogu-haritasi.webp",
+      "src": "assets/images/detail/dogu-haritasi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "d2a7e55bd265a230ba5928a239783f45ad98938dd7db0c6569a5260de5a585c2"
+    },
+    {
+      "id": "ejderha-atlas.webp",
+      "src": "assets/images/detail/ejderha-atlas.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "0ce23d53e7ec9d0f1af53a2178df5c1025680eae33f439a85c1e1fa6e6314de6"
+    },
+    {
+      "id": "ejderha-cover.webp",
+      "src": "assets/images/detail/ejderha-cover.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "ee905fa8dd74ea227ba9232969f7735d47d5ad3a42e9129237ccc82c71b62290"
+    },
+    {
+      "id": "elena-secimi.webp",
+      "src": "assets/images/detail/elena-secimi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "c0f9f8dea17453bb5a10c2d5e8c4bdaeba7094189df711a69856f95553364afa"
+    },
+    {
+      "id": "elis-elma.webp",
+      "src": "assets/images/detail/elis-elma.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "73f05c037b8fa235d4b566217c74f0bf0d90a58ec312ff2296bd1bde0eb2d30d"
+    },
+    {
+      "id": "eski-belgeler.webp",
+      "src": "assets/images/detail/eski-belgeler.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "8bdc81ad25926c4c229e28f22e1c087b46c5ede16e3d3b6349f81036a09a560e"
+    },
+    {
+      "id": "eski-koruyucular.webp",
+      "src": "assets/images/detail/eski-koruyucular.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "cb69cc108cf534aaf05ed5ff45c95ad0b591fdf1719326c8859d6766730b9aa7"
+    },
+    {
+      "id": "eve-donus.webp",
+      "src": "assets/images/detail/eve-donus.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "7a73b47a8483edb08e2241a83dcc9e88aa11a24bc430bcbeff8151792c2804d0"
+    },
+    {
+      "id": "iki-dunyanin-kaderi.webp",
+      "src": "assets/images/detail/iki-dunyanin-kaderi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "76be6cf77677fbd12cb313aa7bdc870d3c92767a44878af3398f467a00209020"
+    },
+    {
+      "id": "iki-kardes.webp",
+      "src": "assets/images/detail/iki-kardes.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "bcefd4d60f7a96fa661841c888c015e38631712e7f91134d8fe8af6c50e32113"
+    },
+    {
+      "id": "kael-demirhane.webp",
+      "src": "assets/images/detail/kael-demirhane.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "57b3caef091fe3751edc9d329a8b5cfe8de83803d8f5576be68d3a6e040d0643"
+    },
+    {
+      "id": "kapinin-sesi.webp",
+      "src": "assets/images/detail/kapinin-sesi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "6b3e4edae230317bc65a11bfa68f53fc2c24f1172646e658d57402837bff163f"
+    },
+    {
+      "id": "kayip-tapinak.webp",
+      "src": "assets/images/detail/kayip-tapinak.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "cab9cc3093d678cfd9b2b22cc7bb09996e0e86549416af677f74c499fd3e3d99"
+    },
+    {
+      "id": "kayip-varis.webp",
+      "src": "assets/images/detail/kayip-varis.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "d58885a14b177d4ab15ae44444208c7e17bf273c6726ddd136421be22719b37c"
+    },
+    {
+      "id": "kizil-muhur.webp",
+      "src": "assets/images/detail/kizil-muhur.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "3218717f6e1e355499ed3428c81b08b882c644428abda36a5145bcaab6ea2cf0"
+    },
+    {
+      "id": "kralice-emri.webp",
+      "src": "assets/images/detail/kralice-emri.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "e29a5dafc3c64faa1e633b435963d2230f15eb4e6834fc369fb79b0c2015176d"
+    },
+    {
+      "id": "kul-saray.webp",
+      "src": "assets/images/detail/kul-saray.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "5a22d30af713027f44dd8ffda2bd7d1f4ce1572bb4d25d88706103391b7e84b3"
+    },
+    {
+      "id": "kuzey-isareti.webp",
+      "src": "assets/images/detail/kuzey-isareti.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "15355129a201589c0be0175c1130a3b33beb9dec3c0de7c768442d5838378273"
+    },
+    {
+      "id": "lyra-defteri.webp",
+      "src": "assets/images/detail/lyra-defteri.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "42f03bc2fa2b45d76e7e940eca605f610adcec399010a729fad6567d471fe498"
+    },
+    {
+      "id": "malrec-son-soz.webp",
+      "src": "assets/images/detail/malrec-son-soz.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "bd0ec56d3a946c464252f160497a8607daafbb3d5aad64c7f954e21337b763f5"
+    },
+    {
+      "id": "muhur-uyanis.webp",
+      "src": "assets/images/detail/muhur-uyanis.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "4aabada7d812601afb58c001cd356eafd3f857590817b361e3ae479515a51607"
+    },
+    {
+      "id": "nerath.webp",
+      "src": "assets/images/detail/nerath.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "503523d43bb3e410af9d3861dba4103b47bf362209a0dc027abfd46f6e0ab56f"
+    },
+    {
+      "id": "saray-koridoru.webp",
+      "src": "assets/images/detail/saray-koridoru.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "a8e0813ad88a78ea78bb7ad9689701b267bdde8c0bc2a9d15e323d594ef4231c"
+    },
+    {
+      "id": "saray-yolu.webp",
+      "src": "assets/images/detail/saray-yolu.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "da782b996660bead85604cd6d0d8174f57a1545ba2001f603224dbd69ec8ce19"
+    },
+    {
+      "id": "seraphine-arsiv.webp",
+      "src": "assets/images/detail/seraphine-arsiv.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "096287bbd263143e265f374927f55740ad48a8ba4d23ab4e2d5c408576cc86ae"
+    },
+    {
+      "id": "sisli-dogu-yolu.webp",
+      "src": "assets/images/detail/sisli-dogu-yolu.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "6a1f254462dc1f78ef9da7f38d4708dafae63d642427ac2b0924598da23a9bdb"
+    },
+    {
+      "id": "son-kapi.webp",
+      "src": "assets/images/detail/son-kapi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "3512ed7e38744931d3177592408ad138be3402f16b2610d1f738fd895a57e42b"
+    },
+    {
+      "id": "son-sinav.webp",
+      "src": "assets/images/detail/son-sinav.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "9aab6e65607ad0916fd7ee3200d2063c95537a4d98d943dfb2b0ae781a82c879"
+    },
+    {
+      "id": "uc-muhur.webp",
+      "src": "assets/images/detail/uc-muhur.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "03c83f0d9b5b09c8e1ae1ea54b2b84c9590f048edf40254e5541875f72a0b205"
+    },
+    {
+      "id": "valthera-varis.webp",
+      "src": "assets/images/detail/valthera-varis.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "23739e4f5494e4e5748c3cbab2e69fa22e3b7d42a6a5f1ae545764f0925cb8e9"
+    },
+    {
+      "id": "yeralti-sehri.webp",
+      "src": "assets/images/detail/yeralti-sehri.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "8c0dcde84ac60aa64b116601ba8c245bc5e9966d67c395ec1a7edf0f9abee55d"
+    },
+    {
+      "id": "yillar-sonra.webp",
+      "src": "assets/images/detail/yillar-sonra.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "b181f53fd5b501089d020fa5525e808aaeb8e4b57ced25877608c4466b2fdd72"
+    },
+    {
+      "id": "dogu-haritasi-480.webp",
+      "src": "assets/images/dogu-haritasi-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "eec77a263881ab87b6ea3f55bcb5f59dede3ecdbd4841403d334cb6a2fea3631"
+    },
+    {
+      "id": "dogu-haritasi.webp",
+      "src": "assets/images/dogu-haritasi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "d2a7e55bd265a230ba5928a239783f45ad98938dd7db0c6569a5260de5a585c2"
+    },
+    {
+      "id": "ejderha-atlas-480.webp",
+      "src": "assets/images/ejderha-atlas-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "fd1db52d19c9dd2bfaf7441f9fc5c28a751e1fae222173b4fc8c95974647d959"
+    },
+    {
+      "id": "ejderha-atlas.webp",
+      "src": "assets/images/ejderha-atlas.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "0ce23d53e7ec9d0f1af53a2178df5c1025680eae33f439a85c1e1fa6e6314de6"
+    },
+    {
+      "id": "ejderha-cover-480.webp",
+      "src": "assets/images/ejderha-cover-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "78daf23b92d92a72a04f3095f5a9d22b90fef90d6dc0f8251005524b86705bb4"
+    },
+    {
+      "id": "ejderha-cover.webp",
+      "src": "assets/images/ejderha-cover.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "ee905fa8dd74ea227ba9232969f7735d47d5ad3a42e9129237ccc82c71b62290"
+    },
+    {
+      "id": "ejderha-hatira-karti-preview.webp",
+      "src": "assets/images/ejderha-hatira-karti-preview.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "90ce3b5b5efea7e9b353cc6267c3db254ca3e6b7d088b586c06c3f69bb9e7bc4"
+    },
+    {
+      "id": "ejderha-hatira-karti.png",
+      "src": "assets/images/ejderha-hatira-karti.png",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "e78cbb1da6e1a6f4c4517e3999cdf6bda159d1bafb97babc311ba8dd20420aeb"
+    },
+    {
+      "id": "ejderha-share.webp",
+      "src": "assets/images/ejderha-share.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "3788bc8f7b3a3ba54f1fdac1ba86f3b706556169adea16e25bb1c9e36b37b4f1"
+    },
+    {
+      "id": "elena-secimi-480.webp",
+      "src": "assets/images/elena-secimi-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "643f9a9d7598601db5d9b59dc532c3fb53c6f07f661447d216f361ce978fcacd"
+    },
+    {
+      "id": "elena-secimi.webp",
+      "src": "assets/images/elena-secimi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "c0f9f8dea17453bb5a10c2d5e8c4bdaeba7094189df711a69856f95553364afa"
+    },
+    {
+      "id": "elis-elma-480.webp",
+      "src": "assets/images/elis-elma-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "6bceadc590e42f3ee130bdad4712bc3f95cf0c4bfb3cbc4b2e0dce0673c18cad"
+    },
+    {
+      "id": "elis-elma.webp",
+      "src": "assets/images/elis-elma.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "73f05c037b8fa235d4b566217c74f0bf0d90a58ec312ff2296bd1bde0eb2d30d"
+    },
+    {
+      "id": "eski-belgeler-480.webp",
+      "src": "assets/images/eski-belgeler-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "564a36291a22d9d17827bbe63e5071ea9f18c3468404dfd0aafca4cd27842ab3"
+    },
+    {
+      "id": "eski-belgeler.webp",
+      "src": "assets/images/eski-belgeler.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "8bdc81ad25926c4c229e28f22e1c087b46c5ede16e3d3b6349f81036a09a560e"
+    },
+    {
+      "id": "eski-koruyucular-480.webp",
+      "src": "assets/images/eski-koruyucular-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "7b5643706446ba586c49c52933c1ed24857c9c7c2f142b0cfca69fe1f4f6e1ce"
+    },
+    {
+      "id": "eski-koruyucular.webp",
+      "src": "assets/images/eski-koruyucular.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "cb69cc108cf534aaf05ed5ff45c95ad0b591fdf1719326c8859d6766730b9aa7"
+    },
+    {
+      "id": "eve-donus-480.webp",
+      "src": "assets/images/eve-donus-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "f7e6a0dab2784422b7f2ff487779dc56991b06037b407b359127355748451db8"
+    },
+    {
+      "id": "eve-donus.webp",
+      "src": "assets/images/eve-donus.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "7a73b47a8483edb08e2241a83dcc9e88aa11a24bc430bcbeff8151792c2804d0"
+    },
+    {
+      "id": "favicon.svg",
+      "src": "assets/images/favicon.svg",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "486d7e112fe2a2d2d7378b7851f601f2b91b80b1901542edbb21f6bb51c1ff6f"
+    },
+    {
+      "id": "icon-192.png",
+      "src": "assets/images/icon-192.png",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "235b652063b32e9cf9175c4b5aafbe7ee86a9d3565e08c1f3b585a002867e718"
+    },
+    {
+      "id": "icon-512.png",
+      "src": "assets/images/icon-512.png",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "4c4e0433f82810cc9763eeaf81d0ff7508effa420472a711af96f92b6153516d"
+    },
+    {
+      "id": "iki-dunyanin-kaderi-480.webp",
+      "src": "assets/images/iki-dunyanin-kaderi-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "26659b39bf9b3a63c4ba29ba64d1d99da8d3a91a03e30d13a8e381f4f98dd9f7"
+    },
+    {
+      "id": "iki-dunyanin-kaderi.webp",
+      "src": "assets/images/iki-dunyanin-kaderi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "76be6cf77677fbd12cb313aa7bdc870d3c92767a44878af3398f467a00209020"
+    },
+    {
+      "id": "iki-kardes-480.webp",
+      "src": "assets/images/iki-kardes-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "31814c6e222770e0aedc4182053ec449b5f11ca01e19eb54e97acdd48e7fe998"
+    },
+    {
+      "id": "iki-kardes.webp",
+      "src": "assets/images/iki-kardes.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "bcefd4d60f7a96fa661841c888c015e38631712e7f91134d8fe8af6c50e32113"
+    },
+    {
+      "id": "kael-demirhane-480.webp",
+      "src": "assets/images/kael-demirhane-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "02e652dde2adae4d2d9b04ef638a7c57c2cf09981e643b3bad0982f5a58c8330"
+    },
+    {
+      "id": "kael-demirhane.webp",
+      "src": "assets/images/kael-demirhane.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "57b3caef091fe3751edc9d329a8b5cfe8de83803d8f5576be68d3a6e040d0643"
+    },
+    {
+      "id": "kapinin-sesi-480.webp",
+      "src": "assets/images/kapinin-sesi-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "0bbb4933d66e3549a019b21749fccdb7c862893257c867bbc2ff6dc28c1b6da7"
+    },
+    {
+      "id": "kapinin-sesi.webp",
+      "src": "assets/images/kapinin-sesi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "6b3e4edae230317bc65a11bfa68f53fc2c24f1172646e658d57402837bff163f"
+    },
+    {
+      "id": "kayip-tapinak-480.webp",
+      "src": "assets/images/kayip-tapinak-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "30fade543e28676b30ce4cc6344e007d482b317963b0908d5cdde4fbf08967bd"
+    },
+    {
+      "id": "kayip-tapinak.webp",
+      "src": "assets/images/kayip-tapinak.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "cab9cc3093d678cfd9b2b22cc7bb09996e0e86549416af677f74c499fd3e3d99"
+    },
+    {
+      "id": "kayip-varis-480.webp",
+      "src": "assets/images/kayip-varis-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "f647ebe7e34517368c1bb18ab95b8567023b48b40c3c1c7bc2792d0b04cafc34"
+    },
+    {
+      "id": "kayip-varis.webp",
+      "src": "assets/images/kayip-varis.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "d58885a14b177d4ab15ae44444208c7e17bf273c6726ddd136421be22719b37c"
+    },
+    {
+      "id": "kizil-muhur-480.webp",
+      "src": "assets/images/kizil-muhur-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "0bf2602077ca083e56f8102698862bc804509084f12a1c20d1ddc2c41c08b066"
+    },
+    {
+      "id": "kizil-muhur.webp",
+      "src": "assets/images/kizil-muhur.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "3218717f6e1e355499ed3428c81b08b882c644428abda36a5145bcaab6ea2cf0"
+    },
+    {
+      "id": "kralice-emri-480.webp",
+      "src": "assets/images/kralice-emri-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "2fd0d8d1956e806979454aa1b4378198223b06ee3b96634661e6ee8ea46fd041"
+    },
+    {
+      "id": "kralice-emri.webp",
+      "src": "assets/images/kralice-emri.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "e29a5dafc3c64faa1e633b435963d2230f15eb4e6834fc369fb79b0c2015176d"
+    },
+    {
+      "id": "kul-saray-480.webp",
+      "src": "assets/images/kul-saray-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "0930c6fea909b27c1e590da29f8c74d2315d292c6dbb10773a6eda6a870a83d6"
+    },
+    {
+      "id": "kul-saray.webp",
+      "src": "assets/images/kul-saray.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "5a22d30af713027f44dd8ffda2bd7d1f4ce1572bb4d25d88706103391b7e84b3"
+    },
+    {
+      "id": "kuzey-isareti-480.webp",
+      "src": "assets/images/kuzey-isareti-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "04857368ec0402dfcfe4737cfedc14987c2826cb4ab37bc46b4543099a309a1c"
+    },
+    {
+      "id": "kuzey-isareti.webp",
+      "src": "assets/images/kuzey-isareti.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "15355129a201589c0be0175c1130a3b33beb9dec3c0de7c768442d5838378273"
+    },
+    {
+      "id": "lyra-defteri-480.webp",
+      "src": "assets/images/lyra-defteri-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "0b6ae655cdc1669b7cf8401a213a49ca75a8548f02440b13c26f2f972880455f"
+    },
+    {
+      "id": "lyra-defteri.webp",
+      "src": "assets/images/lyra-defteri.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "42f03bc2fa2b45d76e7e940eca605f610adcec399010a729fad6567d471fe498"
+    },
+    {
+      "id": "malrec-son-soz-480.webp",
+      "src": "assets/images/malrec-son-soz-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "93e4b43dab6a83cdc766a64cedd7d551f4f73584cfa207dc3ed99f73f1d580d2"
+    },
+    {
+      "id": "malrec-son-soz.webp",
+      "src": "assets/images/malrec-son-soz.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "bd0ec56d3a946c464252f160497a8607daafbb3d5aad64c7f954e21337b763f5"
+    },
+    {
+      "id": "muhur-uyanis-480.webp",
+      "src": "assets/images/muhur-uyanis-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "c80b2968dff50cb8a4ea2ba1e7415a0115c2ddda739f43cbae1d2979e85d7181"
+    },
+    {
+      "id": "muhur-uyanis.webp",
+      "src": "assets/images/muhur-uyanis.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "4aabada7d812601afb58c001cd356eafd3f857590817b361e3ae479515a51607"
+    },
+    {
+      "id": "nerath-480.webp",
+      "src": "assets/images/nerath-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "99c18701cb804efe4fcf57f9c92584833207eabc7ebbd4eaa3d1567d1515f8e7"
+    },
+    {
+      "id": "nerath.webp",
+      "src": "assets/images/nerath.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "503523d43bb3e410af9d3861dba4103b47bf362209a0dc027abfd46f6e0ab56f"
+    },
+    {
+      "id": "reading-rabbit.webp",
+      "src": "assets/images/reading-rabbit.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "3133751baacfb6cda44a196676a818bef62f0362537714791d5eb81986594ff2"
+    },
+    {
+      "id": "sakura-letter.webp",
+      "src": "assets/images/sakura-letter.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "46f749f48cf060c29fe9167f3833345a64b0afeb60c1f50a5c6dc935d8a8d590"
+    },
+    {
+      "id": "sakura-rabbit-story.webp",
+      "src": "assets/images/sakura-rabbit-story.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "29a488598744e112facfb748c4b419a3a941b1f57e7de2eec19b536277629ad7"
+    },
+    {
+      "id": "saray-koridoru-480.webp",
+      "src": "assets/images/saray-koridoru-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "3f9fb625b066d26050d15dd779a9fd927705ab556e7462067f97159d7b905986"
+    },
+    {
+      "id": "saray-koridoru.webp",
+      "src": "assets/images/saray-koridoru.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "a8e0813ad88a78ea78bb7ad9689701b267bdde8c0bc2a9d15e323d594ef4231c"
+    },
+    {
+      "id": "saray-yolu-480.webp",
+      "src": "assets/images/saray-yolu-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "049b816373412edf4bbc48b8ef4e12b55d7b205c6638bf979f375aefe1b52185"
+    },
+    {
+      "id": "saray-yolu.webp",
+      "src": "assets/images/saray-yolu.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "da782b996660bead85604cd6d0d8174f57a1545ba2001f603224dbd69ec8ce19"
+    },
+    {
+      "id": "seraphine-arsiv-480.webp",
+      "src": "assets/images/seraphine-arsiv-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "8b50b867e74c24ff88217783fca59a3898774bbd26957064453fb55a70df757e"
+    },
+    {
+      "id": "seraphine-arsiv.webp",
+      "src": "assets/images/seraphine-arsiv.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "096287bbd263143e265f374927f55740ad48a8ba4d23ab4e2d5c408576cc86ae"
+    },
+    {
+      "id": "sisli-dogu-yolu-480.webp",
+      "src": "assets/images/sisli-dogu-yolu-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "d7e49dd2588f982db0d684d5c70ae4da0fd571d6e3e689f238042415c031bdc2"
+    },
+    {
+      "id": "sisli-dogu-yolu.webp",
+      "src": "assets/images/sisli-dogu-yolu.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "6a1f254462dc1f78ef9da7f38d4708dafae63d642427ac2b0924598da23a9bdb"
+    },
+    {
+      "id": "son-kapi-480.webp",
+      "src": "assets/images/son-kapi-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "11b9d5fa14621ab14fd4a610929c8bd32453b62d33988fefe96b605835d2ae59"
+    },
+    {
+      "id": "son-kapi.webp",
+      "src": "assets/images/son-kapi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "3512ed7e38744931d3177592408ad138be3402f16b2610d1f738fd895a57e42b"
+    },
+    {
+      "id": "son-sinav-480.webp",
+      "src": "assets/images/son-sinav-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "463416b59a992329b3015a034ffb32bb67a7297a019fceaf6f18ce92309fe46e"
+    },
+    {
+      "id": "son-sinav.webp",
+      "src": "assets/images/son-sinav.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "9aab6e65607ad0916fd7ee3200d2063c95537a4d98d943dfb2b0ae781a82c879"
+    },
+    {
+      "id": "uc-muhur-480.webp",
+      "src": "assets/images/uc-muhur-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "feb7db1ca15176064dbfffec5e9fc1c0cbb1dcddd814413feca2ecdebf8d0fa5"
+    },
+    {
+      "id": "uc-muhur.webp",
+      "src": "assets/images/uc-muhur.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "03c83f0d9b5b09c8e1ae1ea54b2b84c9590f048edf40254e5541875f72a0b205"
+    },
+    {
+      "id": "valthera-varis-480.webp",
+      "src": "assets/images/valthera-varis-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "25187be5788a469ebef5394c4ad6718d987038bf64aff7b4ae4df7d99c4c9469"
+    },
+    {
+      "id": "valthera-varis.webp",
+      "src": "assets/images/valthera-varis.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "23739e4f5494e4e5748c3cbab2e69fa22e3b7d42a6a5f1ae545764f0925cb8e9"
+    },
+    {
+      "id": "yeralti-sehri-480.webp",
+      "src": "assets/images/yeralti-sehri-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "7ce4c9249227932dfa0ef15d721cfc251dc7f99e42fd8ff9d71cef0ad43d5620"
+    },
+    {
+      "id": "yeralti-sehri.webp",
+      "src": "assets/images/yeralti-sehri.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "8c0dcde84ac60aa64b116601ba8c245bc5e9966d67c395ec1a7edf0f9abee55d"
+    },
+    {
+      "id": "yillar-sonra-480.webp",
+      "src": "assets/images/yillar-sonra-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "de67fdc95bc52cb03c234fb6ba7a1e3e7331073e12a0d9b33b91ca042a216038"
+    },
+    {
+      "id": "yillar-sonra.webp",
+      "src": "assets/images/yillar-sonra.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "b181f53fd5b501089d020fa5525e808aaeb8e4b57ced25877608c4466b2fdd72"
+    },
+    {
+      "id": "ay-sisi.mp3",
+      "src": "assets/music/ay-sisi.mp3",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "audio",
+      "sha256": "7bfdfb577dd48e51ec96a466978173429ce3efb619454a6d57144760950c8195"
+    },
+    {
+      "id": "muzik.mp3",
+      "src": "assets/music/muzik.mp3",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "audio",
+      "sha256": "fda8ce10cc32a522d1bd4d434e3525c2009bebfffbbe296cea2c18811c711d90"
+    },
+    {
+      "id": "muzik2.mp3",
+      "src": "assets/music/muzik2.mp3",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "audio",
+      "sha256": "d73e53d815f9d5535e8550d490240b2d268668b7a2f191f94d8022e00ba839cc"
+    },
+    {
+      "id": "muzik3.mp3",
+      "src": "assets/music/muzik3.mp3",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "audio",
+      "sha256": "b16a37363b811f21b954e3425a3c11325d5a4d968d4f70353c7057826d65dfe9"
+    },
+    {
+      "id": "muzik4.mp3",
+      "src": "assets/music/muzik4.mp3",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "audio",
+      "sha256": "f9419df6f0da911d7eb0be0a18d70881e85116085e8be855c1983d3e691964c1"
+    },
+    {
+      "id": "muzik5.mp3",
+      "src": "assets/music/muzik5.mp3",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "audio",
+      "sha256": "7aa46c9f762a1022bddf9d1a2e0eefb5ff56c41c61950dfdaf9e928e983f4277"
+    },
+    {
+      "id": "muzik6.mp3",
+      "src": "assets/music/muzik6.mp3",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "audio",
+      "sha256": "41c6aa06659b79329f41e6ab72b33a3edad55df32a8772348c9a74fc24969e30"
+    },
+    {
+      "id": "muzik7.mp3",
+      "src": "assets/music/muzik7.mp3",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "audio",
+      "sha256": "5488dfb7298337c09ca9aa7b0ec10322a32fad1dba9cda7cd827866a4286ddc8"
+    },
+    {
+      "id": "muzik8.mp3",
+      "src": "assets/music/muzik8.mp3",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "audio",
+      "sha256": "7f5d1e92f490d7605b90869188da1bd1f6b83ab3e01a8e90b798d6ff6fbe9b1f"
+    },
+    {
+      "id": "sayfa.wav",
+      "src": "assets/sounds/sayfa.wav",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "audio",
+      "sha256": "2adf7c997976d5aeaff4d70cb52cf34cb4db0493822ffa66cdeb31288643f242"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "prolog",
+      "number": 0,
+      "title": "PROLOG — Bir Krallığın Son Gecesi",
+      "gallery": "assets/images/kul-saray.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/kul-saray.webp"
+      ],
+      "discoveries": [
+        "aurelia",
+        "event-prolog"
+      ]
+    },
+    {
+      "id": "chapter-01",
+      "number": 1,
+      "title": "BÖLÜM 1 — Ravenhill'de Sessiz Bir Sabah",
+      "gallery": "assets/images/kael-demirhane.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/kael-demirhane.webp",
+        "assets/images/elis-elma.webp"
+      ],
+      "discoveries": [
+        "kael",
+        "elis",
+        "ravenhill",
+        "event-chapter-01"
+      ]
+    },
+    {
+      "id": "chapter-02",
+      "number": 2,
+      "title": "BÖLÜM 2 — Eski Belgeler",
+      "gallery": "assets/images/eski-belgeler.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/eski-belgeler.webp"
+      ],
+      "discoveries": [
+        "elena",
+        "event-chapter-02"
+      ]
+    },
+    {
+      "id": "chapter-03",
+      "number": 3,
+      "title": "BÖLÜM 3 — Kraliçenin Emri",
+      "gallery": "assets/images/kralice-emri.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/kralice-emri.webp"
+      ],
+      "discoveries": [
+        "event-chapter-03"
+      ]
+    },
+    {
+      "id": "chapter-04",
+      "number": 4,
+      "title": "BÖLÜM 4 — Saraya Giden Yol",
+      "gallery": "assets/images/saray-yolu.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/saray-yolu.webp"
+      ],
+      "discoveries": [
+        "seraphine",
+        "event-chapter-04"
+      ]
+    },
+    {
+      "id": "chapter-05",
+      "number": 5,
+      "title": "BÖLÜM 5 — Ejderha Lordu ve Kraliçe",
+      "gallery": "assets/images/valthera-varis.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/valthera-varis.webp"
+      ],
+      "discoveries": [
+        "valthera",
+        "event-chapter-05"
+      ]
+    },
+    {
+      "id": "chapter-06",
+      "number": 6,
+      "title": "BÖLÜM 6 — Sarayın İçindeki Düşman",
+      "gallery": "assets/images/saray-koridoru.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/saray-koridoru.webp"
+      ],
+      "discoveries": [
+        "event-chapter-06"
+      ]
+    },
+    {
+      "id": "chapter-07",
+      "number": 7,
+      "title": "BÖLÜM 7 — Dört Yıllık Sır",
+      "gallery": "assets/images/seraphine-arsiv.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/seraphine-arsiv.webp"
+      ],
+      "discoveries": [
+        "event-chapter-07"
+      ]
+    },
+    {
+      "id": "chapter-08",
+      "number": 8,
+      "title": "BÖLÜM 8 — Bir Kız Çocuğunun Sorusu",
+      "gallery": "assets/images/kizil-muhur.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/kizil-muhur.webp"
+      ],
+      "discoveries": [
+        "sozluk-kizil-muhur",
+        "event-chapter-08"
+      ]
+    },
+    {
+      "id": "chapter-09",
+      "number": 9,
+      "title": "BÖLÜM 9 — DOĞU KALESİ'NİN SON MUHAFIZI",
+      "gallery": "assets/images/dogu-haritasi.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/dogu-haritasi.webp"
+      ],
+      "discoveries": [
+        "event-chapter-09"
+      ]
+    },
+    {
+      "id": "chapter-10",
+      "number": 10,
+      "title": "BÖLÜM 10 — ÖLÜLERİN ARASINDAKİ CANLI",
+      "gallery": "assets/images/sisli-dogu-yolu.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/sisli-dogu-yolu.webp"
+      ],
+      "discoveries": [
+        "arven",
+        "event-chapter-10"
+      ]
+    },
+    {
+      "id": "chapter-11",
+      "number": 11,
+      "title": "BÖLÜM 11 — KAYIP VARİS",
+      "gallery": "assets/images/kayip-varis.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/kayip-varis.webp"
+      ],
+      "discoveries": [
+        "dogu-kalesi",
+        "event-chapter-11"
+      ]
+    },
+    {
+      "id": "chapter-12",
+      "number": 12,
+      "title": "BÖLÜM 12 — YERALTI ŞEHRİ",
+      "gallery": "assets/images/yeralti-sehri.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/yeralti-sehri.webp"
+      ],
+      "discoveries": [
+        "yeralti-sehri",
+        "event-chapter-12"
+      ]
+    },
+    {
+      "id": "chapter-13",
+      "number": 13,
+      "title": "BÖLÜM 13 — LYRANIN GİZLİ DEFTERİ",
+      "gallery": "assets/images/lyra-defteri.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/lyra-defteri.webp"
+      ],
+      "discoveries": [
+        "lyra",
+        "sozluk-lyra-defteri",
+        "event-chapter-13"
+      ]
+    },
+    {
+      "id": "chapter-14",
+      "number": 14,
+      "title": "BÖLÜM 14 — İKİ KARDEŞİN YOLU",
+      "gallery": "assets/images/iki-kardes.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/iki-kardes.webp"
+      ],
+      "discoveries": [
+        "event-chapter-14"
+      ]
+    },
+    {
+      "id": "chapter-15",
+      "number": 15,
+      "title": "BÖLÜM 15 — KIZIL MÜHRÜN UYANIŞI",
+      "gallery": "assets/images/muhur-uyanis.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/muhur-uyanis.webp"
+      ],
+      "discoveries": [
+        "malrec",
+        "event-chapter-15"
+      ]
+    },
+    {
+      "id": "chapter-16",
+      "number": 16,
+      "title": "BÖLÜM 16 — ELENA'NIN SEÇİMİ",
+      "gallery": "assets/images/elena-secimi.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/elena-secimi.webp"
+      ],
+      "discoveries": [
+        "event-chapter-16"
+      ]
+    },
+    {
+      "id": "chapter-17",
+      "number": 17,
+      "title": "BÖLÜM 17 — AĞABEYİN SESİ",
+      "gallery": "assets/images/agabeyin-sesi.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/agabeyin-sesi.webp"
+      ],
+      "discoveries": [
+        "event-chapter-17"
+      ]
+    },
+    {
+      "id": "chapter-18",
+      "number": 18,
+      "title": "BÖLÜM 18 — KAYIP TAPINAK",
+      "gallery": "assets/images/kayip-tapinak.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/kayip-tapinak.webp"
+      ],
+      "discoveries": [
+        "kuzey-tapinagi",
+        "event-chapter-18"
+      ]
+    },
+    {
+      "id": "chapter-19",
+      "number": 19,
+      "title": "BÖLÜM 19 — SON KAPININ SIRRI",
+      "gallery": "assets/images/son-kapi.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/son-kapi.webp"
+      ],
+      "discoveries": [
+        "son-kapi",
+        "sozluk-son-kapi",
+        "event-chapter-19"
+      ]
+    },
+    {
+      "id": "chapter-20",
+      "number": 20,
+      "title": "BÖLÜM 20 — EJDERHALARIN YURDU",
+      "gallery": "assets/images/aethor-yurt.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/aethor-yurt.webp"
+      ],
+      "discoveries": [
+        "ejderha-yurdu",
+        "event-chapter-20"
+      ]
+    },
+    {
+      "id": "chapter-21",
+      "number": 21,
+      "title": "BÖLÜM 21 — İKİ DÜNYANIN KADERİ",
+      "gallery": "assets/images/iki-dunyanin-kaderi.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/iki-dunyanin-kaderi.webp"
+      ],
+      "discoveries": [
+        "event-chapter-21"
+      ]
+    },
+    {
+      "id": "chapter-22",
+      "number": 22,
+      "title": "BÖLÜM 22 — Kuzeydeki Eski İşaret",
+      "gallery": "assets/images/kuzey-isareti.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/kuzey-isareti.webp"
+      ],
+      "discoveries": [
+        "aethor",
+        "event-chapter-22"
+      ]
+    },
+    {
+      "id": "chapter-23",
+      "number": 23,
+      "title": "BÖLÜM 23 — Ejderhalardan Önce",
+      "gallery": "assets/images/eski-koruyucular.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/eski-koruyucular.webp"
+      ],
+      "discoveries": [
+        "nerath",
+        "event-chapter-23"
+      ]
+    },
+    {
+      "id": "chapter-24",
+      "number": 24,
+      "title": "BÖLÜM 24 — Malrec'in Son Sözü",
+      "gallery": "assets/images/malrec-son-soz.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/malrec-son-soz.webp"
+      ],
+      "discoveries": [
+        "event-chapter-24"
+      ]
+    },
+    {
+      "id": "chapter-25",
+      "number": 25,
+      "title": "BÖLÜM 25 — Kapının Ötesindeki Ses",
+      "gallery": "assets/images/kapinin-sesi.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/kapinin-sesi.webp"
+      ],
+      "discoveries": [
+        "event-chapter-25"
+      ]
+    },
+    {
+      "id": "chapter-26",
+      "number": 26,
+      "title": "BÖLÜM 26 — Nerath",
+      "gallery": "assets/images/nerath.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/nerath.webp"
+      ],
+      "discoveries": [
+        "event-chapter-26"
+      ]
+    },
+    {
+      "id": "chapter-27",
+      "number": 27,
+      "title": "BÖLÜM 27 — Üç Mührün Sonu",
+      "gallery": "assets/images/uc-muhur.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/uc-muhur.webp"
+      ],
+      "discoveries": [
+        "sozluk-ilk-yemin",
+        "event-chapter-27"
+      ]
+    },
+    {
+      "id": "chapter-28",
+      "number": 28,
+      "title": "BÖLÜM 28 — Son Sınav",
+      "gallery": "assets/images/son-sinav.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/son-sinav.webp"
+      ],
+      "discoveries": [
+        "event-chapter-28"
+      ]
+    },
+    {
+      "id": "chapter-29",
+      "number": 29,
+      "title": "BÖLÜM 29 — Eve Dönüş",
+      "gallery": "assets/images/eve-donus.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/eve-donus.webp"
+      ],
+      "discoveries": [
+        "event-chapter-29"
+      ]
+    },
+    {
+      "id": "chapter-30",
+      "number": 30,
+      "title": "BÖLÜM 30 — Küllerin Altındaki Ejderha",
+      "gallery": "assets/images/yillar-sonra.webp",
+      "opening": null,
+      "inserts": [
+        "assets/images/yillar-sonra.webp"
+      ],
+      "discoveries": [
+        "event-chapter-30"
+      ]
+    }
+  ],
+  "music": [
+    {
+      "id": "ay-sisi",
+      "ad": "Ay Sisi",
+      "dosya": "ay-sisi.mp3",
+      "duration": 32,
+      "format": "mp3",
+      "sira": 1,
+      "artist": "Özgün ambient beste"
+    },
+    {
+      "id": "muzik-1",
+      "ad": "Müzik 1",
+      "dosya": "muzik.mp3",
+      "duration": 270,
+      "format": "mp3",
+      "sira": 2
+    },
+    {
+      "id": "muzik-2",
+      "ad": "Müzik 2",
+      "dosya": "muzik2.mp3",
+      "duration": 270,
+      "format": "mp3",
+      "sira": 3
+    },
+    {
+      "id": "muzik-3",
+      "ad": "Tenebrous Brothers Carnival — Act One",
+      "dosya": "muzik3.mp3",
+      "duration": 237.42695,
+      "format": "mp3",
+      "sira": 4,
+      "artist": "Kevin MacLeod"
+    },
+    {
+      "id": "muzik-4",
+      "ad": "Müzik 4",
+      "dosya": "muzik4.mp3",
+      "duration": 208.274281,
+      "format": "mp3",
+      "sira": 5
+    },
+    {
+      "id": "muzik-5",
+      "ad": "Müzik 5",
+      "dosya": "muzik5.mp3",
+      "duration": 111.046531,
+      "format": "mp3",
+      "sira": 6
+    },
+    {
+      "id": "muzik-6",
+      "ad": "Müzik 6",
+      "dosya": "muzik6.mp3",
+      "duration": 195.984,
+      "format": "mp3",
+      "sira": 7
+    },
+    {
+      "id": "muzik-7",
+      "ad": "Army Dreamers",
+      "dosya": "muzik7.mp3",
+      "duration": 196.162177,
+      "format": "mp3",
+      "sira": 8,
+      "artist": "Kate Bush"
+    },
+    {
+      "id": "muzik-8",
+      "ad": "Golden Brown — Slowed Down Version",
+      "dosya": "muzik8.mp3",
+      "duration": 248.510113,
+      "format": "mp3",
+      "sira": 9,
+      "artist": "The Stranglers"
+    }
+  ],
+  "sounds": [
+    {
+      "id": "sayfa.wav",
+      "src": "assets/sounds/sayfa.wav",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "audio",
+      "sha256": "2adf7c997976d5aeaff4d70cb52cf34cb4db0493822ffa66cdeb31288643f242"
+    }
+  ],
+  "atlas": {
+    "src": "assets/images/ejderha-atlas.webp",
+    "width": 1200,
+    "height": 800,
+    "schematic": true,
+    "note": "Anlatıdan doğrulanan mekânlar. İşaretlerin konumu temsili bir keşif düzenidir.",
+    "hierarchy": {
+      "aurelia": {
+        "fact": "aurelia",
+        "kind": "region",
+        "title": "Aurelia",
+        "src": "assets/images/kul-saray.webp",
+        "quote": "Aurelia Krallığı'nın tarih kitaplarında, bundan yirmi dokuz yıl önce yaşanan büyük savaşın yalnızca birkaç sayfalık kaydı bulunurdu.",
+        "sourceStart": 123,
+        "sourceEnd": 255,
+        "sourceChapter": 0,
+        "unlock": 255,
+        "children": [
+          {
+            "node": "ravenhill",
+            "x": 32,
+            "y": 54,
+            "quote": "Ravenhill'de sabahlar diğer şehirlerden farklıydı.",
+            "sourceChapter": 1,
+            "sourceStart": 6699,
+            "sourceEnd": 6749,
+            "unlock": 6749
+          },
+          {
+            "node": "valthera",
+            "x": 51,
+            "y": 54,
+            "quote": "Valthera'ya ulaştıklarında güneş batmak üzereydi.",
+            "sourceChapter": 5,
+            "sourceStart": 24676,
+            "sourceEnd": 24725,
+            "unlock": 24725
+          }
+        ]
+      },
+      "ravenhill": {
+        "fact": "ravenhill",
+        "kind": "settlement",
+        "title": "Ravenhill",
+        "src": "assets/images/kael-demirhane.webp",
+        "quote": "Ravenhill'de sabahlar diğer şehirlerden farklıydı.",
+        "sourceStart": 6699,
+        "sourceEnd": 6749,
+        "sourceChapter": 1,
+        "unlock": 6749,
+        "children": [],
+        "parent": "aurelia"
+      },
+      "valthera": {
+        "fact": "valthera",
+        "kind": "settlement",
+        "title": "Valthera",
+        "src": "assets/images/valthera-varis.webp",
+        "quote": "Valthera'ya ulaştıklarında güneş batmak üzereydi.",
+        "sourceStart": 24676,
+        "sourceEnd": 24725,
+        "sourceChapter": 5,
+        "unlock": 24725,
+        "children": [],
+        "parent": "aurelia"
+      },
+      "dogu-kalesi": {
+        "fact": "dogu-kalesi",
+        "kind": "landmark",
+        "title": "Doğu Kalesi",
+        "src": "assets/images/kayip-varis.webp",
+        "quote": "Doğu Kalesi'nin taş duvarları, gece boyunca duyulan çan sesleriyle sarsılıyordu. Muhafızlar kulelere yerleşmiş, ana kapılar kapatılmış, kalenin altındaki bütün geçitler kontrol altına alınmıştı.",
+        "sourceStart": 60159,
+        "sourceEnd": 60353,
+        "sourceChapter": 11,
+        "unlock": 60353,
+        "children": [
+          {
+            "node": "yeralti-sehri",
+            "x": 32,
+            "y": 54,
+            "quote": "Gizli geçidin sonunda geniş bir merdiven uzanıyordu. Taş basamaklar, kalenin altındaki karanlığa doğru ilerliyordu.",
+            "sourceChapter": 12,
+            "sourceStart": 63752,
+            "sourceEnd": 63867,
+            "unlock": 63867
+          }
+        ]
+      },
+      "yeralti-sehri": {
+        "fact": "yeralti-sehri",
+        "kind": "landmark",
+        "title": "Yeraltı Şehri",
+        "src": "assets/images/yeralti-sehri.webp",
+        "quote": "Gizli geçidin sonunda geniş bir merdiven uzanıyordu. Taş basamaklar, kalenin altındaki karanlığa doğru ilerliyordu.",
+        "sourceStart": 63752,
+        "sourceEnd": 63867,
+        "sourceChapter": 12,
+        "unlock": 63867,
+        "children": [],
+        "parent": "dogu-kalesi"
+      },
+      "kuzey-tapinagi": {
+        "fact": "kuzey-tapinagi",
+        "kind": "landmark",
+        "title": "Kayıp Tapınak",
+        "src": "assets/images/kayip-tapinak.webp",
+        "quote": "Kuzey geçidine ulaşmak için iki gün boyunca dağların arasından ilerlediler.",
+        "sourceStart": 78967,
+        "sourceEnd": 79042,
+        "sourceChapter": 18,
+        "unlock": 79042,
+        "children": [
+          {
+            "node": "son-kapi",
+            "x": 32,
+            "y": 54,
+            "quote": "Tapınağın içindeki hava ağırlaşmıştı.",
+            "sourceChapter": 19,
+            "sourceStart": 81371,
+            "sourceEnd": 81408,
+            "unlock": 81408
+          }
+        ]
+      },
+      "son-kapi": {
+        "fact": "son-kapi",
+        "kind": "landmark",
+        "title": "Son Kapı",
+        "src": "assets/images/son-kapi.webp",
+        "quote": "Tapınağın içindeki hava ağırlaşmıştı.",
+        "sourceStart": 81371,
+        "sourceEnd": 81408,
+        "sourceChapter": 19,
+        "unlock": 81408,
+        "children": [],
+        "parent": "kuzey-tapinagi"
+      },
+      "ejderha-yurdu": {
+        "fact": "ejderha-yurdu",
+        "kind": "region",
+        "title": "Ejderhaların Yurdu",
+        "src": "assets/images/aethor-yurt.webp",
+        "quote": "Kapının ardında, daha önce hiçbir insanın görmediği bir dünya uzanıyordu.",
+        "sourceStart": 83697,
+        "sourceEnd": 83770,
+        "sourceChapter": 20,
+        "unlock": 83770,
+        "children": []
+      }
+    },
+    "routes": [
+      {
+        "id": "ravenhill-to-valthera",
+        "from": "ravenhill",
+        "to": "valthera",
+        "label": "Ravenhill · Valthera",
+        "quote": "Valthera'ya ulaştıklarında güneş batmak üzereydi.",
+        "sourceStart": 24676,
+        "sourceEnd": 24725,
+        "unlock": 24725,
+        "sourceChapter": 5
+      },
+      {
+        "id": "valthera-to-dogu-kalesi",
+        "from": "valthera",
+        "to": "dogu-kalesi",
+        "label": "Valthera · Doğu Kalesi",
+        "quote": "Doğu Kalesi'nin taş duvarları, gece boyunca duyulan çan sesleriyle sarsılıyordu. Muhafızlar kulelere yerleşmiş, ana kapılar kapatılmış, kalenin altındaki bütün geçitler kontrol altına alınmıştı.",
+        "sourceStart": 60159,
+        "sourceEnd": 60353,
+        "unlock": 60353,
+        "sourceChapter": 11
+      },
+      {
+        "id": "dogu-kalesi-to-yeralti-sehri",
+        "from": "dogu-kalesi",
+        "to": "yeralti-sehri",
+        "label": "Doğu Kalesi · Yeraltı Şehri",
+        "quote": "Gizli geçidin sonunda geniş bir merdiven uzanıyordu. Taş basamaklar, kalenin altındaki karanlığa doğru ilerliyordu.",
+        "sourceStart": 63752,
+        "sourceEnd": 63867,
+        "unlock": 63867,
+        "sourceChapter": 12
+      },
+      {
+        "id": "kuzey-tapinagi-to-son-kapi",
+        "from": "kuzey-tapinagi",
+        "to": "son-kapi",
+        "label": "Kayıp Tapınak · Son Kapı",
+        "quote": "Tapınağın içindeki hava ağırlaşmıştı.",
+        "sourceStart": 81371,
+        "sourceEnd": 81408,
+        "unlock": 81408,
+        "sourceChapter": 19
+      },
+      {
+        "id": "son-kapi-to-ejderha-yurdu",
+        "from": "son-kapi",
+        "to": "ejderha-yurdu",
+        "label": "Son Kapı · Ejderhaların Yurdu",
+        "quote": "Kapının ardında, daha önce hiçbir insanın görmediği bir dünya uzanıyordu.",
+        "sourceStart": 83697,
+        "sourceEnd": 83770,
+        "unlock": 83770,
+        "sourceChapter": 20
+      }
+    ],
+    "temporal": {},
+    "riders": [],
+    "regions": [
+      {
+        "id": "aurelia",
+        "name": "Aurelia",
+        "motif": "Aurelia",
+        "quote": "Aurelia Krallığı'nın tarih kitaplarında, bundan yirmi dokuz yıl önce yaşanan büyük savaşın yalnızca birkaç sayfalık kaydı bulunurdu.",
+        "sourceStart": 123,
+        "sourceEnd": 255,
+        "sourceChapter": 0,
+        "unlock": 255
+      },
+      {
+        "id": "ejderha-yurdu",
+        "name": "Ejderhaların Yurdu",
+        "motif": "Ejderhaların Yurdu",
+        "quote": "Kapının ardında, daha önce hiçbir insanın görmediği bir dünya uzanıyordu.",
+        "sourceStart": 83697,
+        "sourceEnd": 83770,
+        "sourceChapter": 20,
+        "unlock": 83770
+      }
+    ]
+  },
+  "visuals": {
+    "aurelia": {
+      "src": "assets/images/kul-saray.webp",
+      "type": "illustration",
+      "scene": "kul-saray",
+      "unlock": 255
+    },
+    "ravenhill": {
+      "src": "assets/images/kael-demirhane.webp",
+      "type": "illustration",
+      "scene": "kael-demirhane",
+      "unlock": 6749
+    },
+    "valthera": {
+      "src": "assets/images/valthera-varis.webp",
+      "type": "illustration",
+      "scene": "valthera-varis",
+      "unlock": 24725
+    },
+    "dogu-kalesi": {
+      "src": "assets/images/kayip-varis.webp",
+      "type": "illustration",
+      "scene": "kayip-varis",
+      "unlock": 60419
+    },
+    "yeralti-sehri": {
+      "src": "assets/images/yeralti-sehri.webp",
+      "type": "illustration",
+      "scene": "yeralti-sehri",
+      "unlock": 63867
+    },
+    "kuzey-tapinagi": {
+      "src": "assets/images/kayip-tapinak.webp",
+      "type": "illustration",
+      "scene": "kayip-tapinak",
+      "unlock": 79042
+    },
+    "son-kapi": {
+      "src": "assets/images/son-kapi.webp",
+      "type": "illustration",
+      "scene": "son-kapi",
+      "unlock": 81408
+    },
+    "ejderha-yurdu": {
+      "src": "assets/images/aethor-yurt.webp",
+      "type": "illustration",
+      "scene": "aethor-yurt",
+      "unlock": 83770
+    },
+    "kael": {
+      "src": "assets/images/kael-demirhane.webp",
+      "type": "illustration",
+      "unlock": 7691
+    },
+    "elis": {
+      "src": "assets/images/elis-elma.webp",
+      "type": "illustration",
+      "unlock": 11228
+    },
+    "elena": {
+      "src": "assets/images/elena-secimi.webp",
+      "type": "illustration",
+      "unlock": 74299
+    },
+    "seraphine": {
+      "src": "assets/images/seraphine-arsiv.webp",
+      "type": "illustration",
+      "unlock": 31317
+    },
+    "arven": {
+      "src": "assets/images/sisli-dogu-yolu.webp",
+      "type": "illustration",
+      "unlock": 46447
+    },
+    "lyra": {
+      "src": "assets/images/lyra-defteri.webp",
+      "type": "illustration",
+      "unlock": 67026
+    },
+    "aethor": {
+      "src": "assets/images/kuzey-isareti.webp",
+      "type": "illustration",
+      "unlock": 94123
+    },
+    "malrec": {
+      "src": "assets/images/muhur-uyanis.webp",
+      "type": "illustration",
+      "unlock": 72319
+    },
+    "nerath": {
+      "src": "assets/images/nerath.webp",
+      "type": "illustration",
+      "unlock": 102528
+    }
+  },
+  "locations": {
+    "aurelia": {
+      "name": "Aurelia",
+      "src": "assets/images/kul-saray.webp",
+      "areas": [
+        {
+          "id": "kul-saray",
+          "name": "PROLOG — Bir Krallığın Son Gecesi",
+          "label": "PROLOG — Bir Krallığın Son Gecesi",
+          "quote": "Aurelia Krallığı'nın tarih kitaplarında, bundan yirmi dokuz yıl önce yaşanan büyük savaşın yalnızca birkaç sayfalık kaydı bulunurdu.",
+          "sourceChapter": 0,
+          "src": "assets/images/kul-saray.webp",
+          "memorySrc": "assets/images/kul-saray.webp",
+          "x": 28,
+          "y": 37,
+          "sourceStart": 123,
+          "sourceEnd": 255,
+          "unlock": 255,
+          "chapter": {
+            "id": "prolog",
+            "number": 0,
+            "sourceChapter": 0,
+            "title": "PROLOG — Bir Krallığın Son Gecesi",
+            "offset": 91
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "navigate-ravenhill",
+          "node": "ravenhill",
+          "kind": "city",
+          "name": "Ravenhill",
+          "label": "Ravenhill",
+          "x": 32,
+          "y": 54,
+          "src": "assets/images/kael-demirhane.webp",
+          "memorySrc": "assets/images/kael-demirhane.webp",
+          "quote": "Ravenhill'de sabahlar diğer şehirlerden farklıydı.",
+          "sourceStart": 6699,
+          "sourceEnd": 6749,
+          "unlock": 6749,
+          "characters": []
+        },
+        {
+          "id": "navigate-valthera",
+          "node": "valthera",
+          "kind": "city",
+          "name": "Valthera",
+          "label": "Valthera",
+          "x": 51,
+          "y": 54,
+          "src": "assets/images/valthera-varis.webp",
+          "memorySrc": "assets/images/valthera-varis.webp",
+          "quote": "Valthera'ya ulaştıklarında güneş batmak üzereydi.",
+          "sourceStart": 24676,
+          "sourceEnd": 24725,
+          "unlock": 24725,
+          "characters": []
+        }
+      ]
+    },
+    "ravenhill": {
+      "name": "Ravenhill",
+      "src": "assets/images/kael-demirhane.webp",
+      "areas": [
+        {
+          "id": "kael-demirhane",
+          "name": "BÖLÜM 1 — Ravenhill'de Sessiz Bir Sabah",
+          "label": "Ravenhill'de Sessiz Bir Sabah",
+          "quote": "Ravenhill'de sabahlar diğer şehirlerden farklıydı.",
+          "sourceChapter": 1,
+          "src": "assets/images/kael-demirhane.webp",
+          "memorySrc": "assets/images/kael-demirhane.webp",
+          "x": 14,
+          "y": 37,
+          "sourceStart": 6699,
+          "sourceEnd": 6749,
+          "unlock": 6749,
+          "chapter": {
+            "id": "chapter-01",
+            "number": 1,
+            "sourceChapter": 1,
+            "title": "BÖLÜM 1 — Ravenhill'de Sessiz Bir Sabah",
+            "offset": 6655
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "elis-elma",
+          "name": "BÖLÜM 1 — Ravenhill'de Sessiz Bir Sabah",
+          "label": "Ravenhill'de Sessiz Bir Sabah",
+          "quote": "Küçük kızın üzerinde mavi bir elbise vardı. Saçları iki yandan örülmüş, ayakkabılarının üzerinde çamur lekeleri oluşmuştu.",
+          "sourceChapter": 1,
+          "src": "assets/images/elis-elma.webp",
+          "memorySrc": "assets/images/elis-elma.webp",
+          "x": 32,
+          "y": 37,
+          "sourceStart": 11106,
+          "sourceEnd": 11228,
+          "unlock": 11228,
+          "chapter": {
+            "id": "chapter-01",
+            "number": 1,
+            "sourceChapter": 1,
+            "title": "BÖLÜM 1 — Ravenhill'de Sessiz Bir Sabah",
+            "offset": 6655
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "eski-belgeler",
+          "name": "BÖLÜM 2 — Eski Belgeler",
+          "label": "Eski Belgeler",
+          "quote": "Elena o akşam Elis'i yatırdıktan sonra mutfaktaki küçük masaya oturdu.",
+          "sourceChapter": 2,
+          "src": "assets/images/eski-belgeler.webp",
+          "memorySrc": "assets/images/eski-belgeler.webp",
+          "x": 50,
+          "y": 37,
+          "sourceStart": 14620,
+          "sourceEnd": 14690,
+          "unlock": 14690,
+          "chapter": {
+            "id": "chapter-02",
+            "number": 2,
+            "sourceChapter": 2,
+            "title": "BÖLÜM 2 — Eski Belgeler",
+            "offset": 14593
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "saray-yolu",
+          "name": "BÖLÜM 4 — Saraya Giden Yol",
+          "label": "Saraya Giden Yol",
+          "quote": "Kael, kraliyet muhafızlarını demirhanenin önünde gördüğünde şaşırmadı.",
+          "sourceChapter": 4,
+          "src": "assets/images/saray-yolu.webp",
+          "memorySrc": "assets/images/saray-yolu.webp",
+          "x": 68,
+          "y": 37,
+          "sourceStart": 22074,
+          "sourceEnd": 22144,
+          "unlock": 22144,
+          "chapter": {
+            "id": "chapter-04",
+            "number": 4,
+            "sourceChapter": 4,
+            "title": "BÖLÜM 4 — Saraya Giden Yol",
+            "offset": 22042
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "kizil-muhur",
+          "name": "BÖLÜM 8 — Bir Kız Çocuğunun Sorusu",
+          "label": "Bir Kız Çocuğunun Sorusu",
+          "quote": "Ama bunun için önce Kızıl Mühür'ün gerçeğini öğrenmesi gerekiyordu.",
+          "sourceChapter": 8,
+          "src": "assets/images/kizil-muhur.webp",
+          "memorySrc": "assets/images/kizil-muhur.webp",
+          "x": 86,
+          "y": 37,
+          "sourceStart": 37442,
+          "sourceEnd": 37509,
+          "unlock": 37509,
+          "chapter": {
+            "id": "chapter-08",
+            "number": 8,
+            "sourceChapter": 8,
+            "title": "BÖLÜM 8 — Bir Kız Çocuğunun Sorusu",
+            "offset": 33405
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "lyra-defteri",
+          "name": "BÖLÜM 13 — LYRANIN GİZLİ DEFTERİ",
+          "label": "LYRANIN GİZLİ DEFTERİ",
+          "quote": "Ravenhill'de Elena, Lyra'nın defterini masanın üzerine açmıştı.",
+          "sourceChapter": 13,
+          "src": "assets/images/lyra-defteri.webp",
+          "memorySrc": "assets/images/lyra-defteri.webp",
+          "x": 14,
+          "y": 51,
+          "sourceStart": 66963,
+          "sourceEnd": 67026,
+          "unlock": 67026,
+          "chapter": {
+            "id": "chapter-13",
+            "number": 13,
+            "sourceChapter": 13,
+            "title": "BÖLÜM 13 — LYRANIN GİZLİ DEFTERİ",
+            "offset": 66929
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "elena-secimi",
+          "name": "BÖLÜM 16 — ELENA'NIN SEÇİMİ",
+          "label": "ELENA'NIN SEÇİMİ",
+          "quote": "Ertesi sabah Ravenhill'in meydanında insanlar toplanmıştı.",
+          "sourceChapter": 16,
+          "src": "assets/images/elena-secimi.webp",
+          "memorySrc": "assets/images/elena-secimi.webp",
+          "x": 32,
+          "y": 51,
+          "sourceStart": 74241,
+          "sourceEnd": 74299,
+          "unlock": 74299,
+          "chapter": {
+            "id": "chapter-16",
+            "number": 16,
+            "sourceChapter": 16,
+            "title": "BÖLÜM 16 — ELENA'NIN SEÇİMİ",
+            "offset": 74212
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "kuzey-isareti",
+          "name": "BÖLÜM 22 — Kuzeydeki Eski İşaret",
+          "label": "Kuzeydeki Eski İşaret",
+          "quote": "Aethor, köyün dışındaki tepede bekliyordu. Beyaz pulları sabah ışığında parlıyor, gözleri uzak dağların ardındaki bir noktaya kilitleniyordu.",
+          "sourceChapter": 22,
+          "src": "assets/images/kuzey-isareti.webp",
+          "memorySrc": "assets/images/kuzey-isareti.webp",
+          "x": 50,
+          "y": 51,
+          "sourceStart": 93982,
+          "sourceEnd": 94123,
+          "unlock": 94123,
+          "chapter": {
+            "id": "chapter-22",
+            "number": 22,
+            "sourceChapter": 22,
+            "title": "BÖLÜM 22 — Kuzeydeki Eski İşaret",
+            "offset": 93622
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "eve-donus",
+          "name": "BÖLÜM 29 — Eve Dönüş",
+          "label": "Eve Dönüş",
+          "quote": "Ravenhill'e döndüklerinde köyün meydanında kalabalık bir topluluk onları bekliyordu.",
+          "sourceChapter": 29,
+          "src": "assets/images/eve-donus.webp",
+          "memorySrc": "assets/images/eve-donus.webp",
+          "x": 68,
+          "y": 51,
+          "sourceStart": 109026,
+          "sourceEnd": 109110,
+          "unlock": 109110,
+          "chapter": {
+            "id": "chapter-29",
+            "number": 29,
+            "sourceChapter": 29,
+            "title": "BÖLÜM 29 — Eve Dönüş",
+            "offset": 109004
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "yillar-sonra",
+          "name": "BÖLÜM 30 — Küllerin Altındaki Ejderha",
+          "label": "Küllerin Altındaki Ejderha",
+          "quote": "Aradan yıllar geçti.",
+          "sourceChapter": 30,
+          "src": "assets/images/yillar-sonra.webp",
+          "memorySrc": "assets/images/yillar-sonra.webp",
+          "x": 86,
+          "y": 51,
+          "sourceStart": 111042,
+          "sourceEnd": 111062,
+          "unlock": 111062,
+          "chapter": {
+            "id": "chapter-30",
+            "number": 30,
+            "sourceChapter": 30,
+            "title": "BÖLÜM 30 — Küllerin Altındaki Ejderha",
+            "offset": 111003
+          },
+          "characters": [],
+          "discoveries": []
+        }
+      ]
+    },
+    "valthera": {
+      "name": "Valthera",
+      "src": "assets/images/valthera-varis.webp",
+      "areas": [
+        {
+          "id": "kralice-emri",
+          "name": "BÖLÜM 3 — Kraliçenin Emri",
+          "label": "Kraliçenin Emri",
+          "quote": "Ertesi sabah Valthera Sarayı'nda olağan dışı bir toplantı düzenlendi.",
+          "sourceChapter": 3,
+          "src": "assets/images/kralice-emri.webp",
+          "memorySrc": "assets/images/kralice-emri.webp",
+          "x": 28,
+          "y": 37,
+          "sourceStart": 18321,
+          "sourceEnd": 18390,
+          "unlock": 24725,
+          "chapter": {
+            "id": "chapter-03",
+            "number": 3,
+            "sourceChapter": 3,
+            "title": "BÖLÜM 3 — Kraliçenin Emri",
+            "offset": 18292
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "valthera-varis",
+          "name": "BÖLÜM 5 — Ejderha Lordu ve Kraliçe",
+          "label": "Ejderha Lordu ve Kraliçe",
+          "quote": "Valthera'ya ulaştıklarında güneş batmak üzereydi.",
+          "sourceChapter": 5,
+          "src": "assets/images/valthera-varis.webp",
+          "memorySrc": "assets/images/valthera-varis.webp",
+          "x": 50,
+          "y": 37,
+          "sourceStart": 24676,
+          "sourceEnd": 24725,
+          "unlock": 24725,
+          "chapter": {
+            "id": "chapter-05",
+            "number": 5,
+            "sourceChapter": 5,
+            "title": "BÖLÜM 5 — Ejderha Lordu ve Kraliçe",
+            "offset": 24637
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "saray-koridoru",
+          "name": "BÖLÜM 6 — Sarayın İçindeki Düşman",
+          "label": "Sarayın İçindeki Düşman",
+          "quote": "Koridorun sonunda iki muhafız yerde yatıyordu.",
+          "sourceChapter": 6,
+          "src": "assets/images/saray-koridoru.webp",
+          "memorySrc": "assets/images/saray-koridoru.webp",
+          "x": 72,
+          "y": 37,
+          "sourceStart": 28491,
+          "sourceEnd": 28537,
+          "unlock": 28537,
+          "chapter": {
+            "id": "chapter-06",
+            "number": 6,
+            "sourceChapter": 6,
+            "title": "BÖLÜM 6 — Sarayın İçindeki Düşman",
+            "offset": 28453
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "seraphine-arsiv",
+          "name": "BÖLÜM 7 — Dört Yıllık Sır",
+          "label": "Dört Yıllık Sır",
+          "quote": "Seraphine, Kael'i sarayın eski arşiv bölümüne götürdü.",
+          "sourceChapter": 7,
+          "src": "assets/images/seraphine-arsiv.webp",
+          "memorySrc": "assets/images/seraphine-arsiv.webp",
+          "x": 28,
+          "y": 51,
+          "sourceStart": 31263,
+          "sourceEnd": 31317,
+          "unlock": 31317,
+          "chapter": {
+            "id": "chapter-07",
+            "number": 7,
+            "sourceChapter": 7,
+            "title": "BÖLÜM 7 — Dört Yıllık Sır",
+            "offset": 30803
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "dogu-haritasi",
+          "name": "BÖLÜM 9 — DOĞU KALESİ'NİN SON MUHAFIZI",
+          "label": "DOĞU KALESİ'NİN SON MUHAFIZI",
+          "quote": "Önünde açılmış harita üzerinde üç yer işaretlenmişti.",
+          "sourceChapter": 9,
+          "src": "assets/images/dogu-haritasi.webp",
+          "memorySrc": "assets/images/dogu-haritasi.webp",
+          "x": 50,
+          "y": 51,
+          "sourceStart": 38167,
+          "sourceEnd": 38220,
+          "unlock": 38220,
+          "chapter": {
+            "id": "chapter-09",
+            "number": 9,
+            "sourceChapter": 9,
+            "title": "BÖLÜM 9 — DOĞU KALESİ'NİN SON MUHAFIZI",
+            "offset": 37649
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "malrec-son-soz",
+          "name": "BÖLÜM 24 — Malrec'in Son Sözü",
+          "label": "Malrec'in Son Sözü",
+          "quote": "Aynı saatlerde Valthera'da, eski kalenin altındaki gözetim odasında Malrec sessizce oturuyordu.",
+          "sourceChapter": 24,
+          "src": "assets/images/malrec-son-soz.webp",
+          "memorySrc": "assets/images/malrec-son-soz.webp",
+          "x": 72,
+          "y": 51,
+          "sourceStart": 98339,
+          "sourceEnd": 98434,
+          "unlock": 98434,
+          "chapter": {
+            "id": "chapter-24",
+            "number": 24,
+            "sourceChapter": 24,
+            "title": "BÖLÜM 24 — Malrec'in Son Sözü",
+            "offset": 98308
+          },
+          "characters": [],
+          "discoveries": []
+        }
+      ]
+    },
+    "dogu-kalesi": {
+      "name": "Doğu Kalesi",
+      "src": "assets/images/kayip-varis.webp",
+      "areas": [
+        {
+          "id": "sisli-dogu-yolu",
+          "name": "BÖLÜM 10 — ÖLÜLERİN ARASINDAKİ CANLI",
+          "label": "ÖLÜLERİN ARASINDAKİ CANLI",
+          "quote": "Doğuya uzanan yol, sabahın ilk ışıklarıyla birlikte sislerin arasına gömülmüştü.",
+          "sourceChapter": 10,
+          "src": "assets/images/sisli-dogu-yolu.webp",
+          "memorySrc": "assets/images/sisli-dogu-yolu.webp",
+          "x": 28,
+          "y": 37,
+          "sourceStart": 46066,
+          "sourceEnd": 46146,
+          "unlock": 60353,
+          "chapter": {
+            "id": "chapter-10",
+            "number": 10,
+            "sourceChapter": 10,
+            "title": "BÖLÜM 10 — ÖLÜLERİN ARASINDAKİ CANLI",
+            "offset": 46028
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "kayip-varis",
+          "name": "BÖLÜM 11 — KAYIP VARİS",
+          "label": "KAYIP VARİS",
+          "quote": "Kael ise annesinin karşısında, küçük odada hareketsiz duruyordu.",
+          "sourceChapter": 11,
+          "src": "assets/images/kayip-varis.webp",
+          "memorySrc": "assets/images/kayip-varis.webp",
+          "x": 50,
+          "y": 37,
+          "sourceStart": 60355,
+          "sourceEnd": 60419,
+          "unlock": 60419,
+          "chapter": {
+            "id": "chapter-11",
+            "number": 11,
+            "sourceChapter": 11,
+            "title": "BÖLÜM 11 — KAYIP VARİS",
+            "offset": 60135
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "navigate-yeralti-sehri",
+          "node": "yeralti-sehri",
+          "kind": "city",
+          "name": "Yeraltı Şehri",
+          "label": "Yeraltı Şehri",
+          "x": 32,
+          "y": 54,
+          "src": "assets/images/yeralti-sehri.webp",
+          "memorySrc": "assets/images/yeralti-sehri.webp",
+          "quote": "Gizli geçidin sonunda geniş bir merdiven uzanıyordu. Taş basamaklar, kalenin altındaki karanlığa doğru ilerliyordu.",
+          "sourceStart": 63752,
+          "sourceEnd": 63867,
+          "unlock": 63867,
+          "characters": []
+        }
+      ]
+    },
+    "yeralti-sehri": {
+      "name": "Yeraltı Şehri",
+      "src": "assets/images/yeralti-sehri.webp",
+      "areas": [
+        {
+          "id": "yeralti-sehri",
+          "name": "BÖLÜM 12 — YERALTI ŞEHRİ",
+          "label": "YERALTI ŞEHRİ",
+          "quote": "Gizli geçidin sonunda geniş bir merdiven uzanıyordu. Taş basamaklar, kalenin altındaki karanlığa doğru ilerliyordu.",
+          "sourceChapter": 12,
+          "src": "assets/images/yeralti-sehri.webp",
+          "memorySrc": "assets/images/yeralti-sehri.webp",
+          "x": 28,
+          "y": 37,
+          "sourceStart": 63752,
+          "sourceEnd": 63867,
+          "unlock": 63867,
+          "chapter": {
+            "id": "chapter-12",
+            "number": 12,
+            "sourceChapter": 12,
+            "title": "BÖLÜM 12 — YERALTI ŞEHRİ",
+            "offset": 63726
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "iki-kardes",
+          "name": "BÖLÜM 14 — İKİ KARDEŞİN YOLU",
+          "label": "İKİ KARDEŞİN YOLU",
+          "quote": "Yeraltı şehrinde Kael, taş levhada gördüğü görüntünün etkisinden çıkamamıştı.",
+          "sourceChapter": 14,
+          "src": "assets/images/iki-kardes.webp",
+          "memorySrc": "assets/images/iki-kardes.webp",
+          "x": 50,
+          "y": 37,
+          "sourceStart": 69307,
+          "sourceEnd": 69384,
+          "unlock": 69384,
+          "chapter": {
+            "id": "chapter-14",
+            "number": 14,
+            "sourceChapter": 14,
+            "title": "BÖLÜM 14 — İKİ KARDEŞİN YOLU",
+            "offset": 69277
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "agabeyin-sesi",
+          "name": "BÖLÜM 17 — AĞABEYİN SESİ",
+          "label": "AĞABEYİN SESİ",
+          "quote": "Doğu Kalesi'nin altındaki yeraltı şehrinde Kael, annesiyle birlikte eski arşivleri inceliyordu.",
+          "sourceChapter": 17,
+          "src": "assets/images/agabeyin-sesi.webp",
+          "memorySrc": "assets/images/agabeyin-sesi.webp",
+          "x": 72,
+          "y": 37,
+          "sourceStart": 76677,
+          "sourceEnd": 76772,
+          "unlock": 76772,
+          "chapter": {
+            "id": "chapter-17",
+            "number": 17,
+            "sourceChapter": 17,
+            "title": "BÖLÜM 17 — AĞABEYİN SESİ",
+            "offset": 76651
+          },
+          "characters": [],
+          "discoveries": []
+        }
+      ]
+    },
+    "kuzey-tapinagi": {
+      "name": "Kayıp Tapınak",
+      "src": "assets/images/kayip-tapinak.webp",
+      "areas": [
+        {
+          "id": "muhur-uyanis",
+          "name": "BÖLÜM 15 — KIZIL MÜHRÜN UYANIŞI",
+          "label": "KIZIL MÜHRÜN UYANIŞI",
+          "quote": "Malrec, kuzeydeki eski tapınağın altında bulunan geniş salonda bekliyordu.",
+          "sourceChapter": 15,
+          "src": "assets/images/muhur-uyanis.webp",
+          "memorySrc": "assets/images/muhur-uyanis.webp",
+          "x": 28,
+          "y": 37,
+          "sourceStart": 72245,
+          "sourceEnd": 72319,
+          "unlock": 79042,
+          "chapter": {
+            "id": "chapter-15",
+            "number": 15,
+            "sourceChapter": 15,
+            "title": "BÖLÜM 15 — KIZIL MÜHRÜN UYANIŞI",
+            "offset": 72212
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "kayip-tapinak",
+          "name": "BÖLÜM 18 — KAYIP TAPINAK",
+          "label": "KAYIP TAPINAK",
+          "quote": "Kuzey geçidine ulaşmak için iki gün boyunca dağların arasından ilerlediler.",
+          "sourceChapter": 18,
+          "src": "assets/images/kayip-tapinak.webp",
+          "memorySrc": "assets/images/kayip-tapinak.webp",
+          "x": 50,
+          "y": 37,
+          "sourceStart": 78967,
+          "sourceEnd": 79042,
+          "unlock": 79042,
+          "chapter": {
+            "id": "chapter-18",
+            "number": 18,
+            "sourceChapter": 18,
+            "title": "BÖLÜM 18 — KAYIP TAPINAK",
+            "offset": 78941
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "son-kapi",
+          "name": "BÖLÜM 19 — SON KAPININ SIRRI",
+          "label": "SON KAPININ SIRRI",
+          "quote": "Tapınağın içindeki hava ağırlaşmıştı.",
+          "sourceChapter": 19,
+          "src": "assets/images/son-kapi.webp",
+          "memorySrc": "assets/images/son-kapi.webp",
+          "x": 72,
+          "y": 37,
+          "sourceStart": 81371,
+          "sourceEnd": 81408,
+          "unlock": 81408,
+          "chapter": {
+            "id": "chapter-19",
+            "number": 19,
+            "sourceChapter": 19,
+            "title": "BÖLÜM 19 — SON KAPININ SIRRI",
+            "offset": 81341
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "eski-koruyucular",
+          "name": "BÖLÜM 23 — Ejderhalardan Önce",
+          "label": "Ejderhalardan Önce",
+          "quote": "Kuzey yolculuğu üç gün sürdü.",
+          "sourceChapter": 23,
+          "src": "assets/images/eski-koruyucular.webp",
+          "memorySrc": "assets/images/eski-koruyucular.webp",
+          "x": 28,
+          "y": 51,
+          "sourceStart": 95934,
+          "sourceEnd": 95963,
+          "unlock": 95963,
+          "chapter": {
+            "id": "chapter-23",
+            "number": 23,
+            "sourceChapter": 23,
+            "title": "BÖLÜM 23 — Ejderhalardan Önce",
+            "offset": 95903
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "navigate-son-kapi",
+          "node": "son-kapi",
+          "kind": "city",
+          "name": "Son Kapı",
+          "label": "Son Kapı",
+          "x": 32,
+          "y": 54,
+          "src": "assets/images/son-kapi.webp",
+          "memorySrc": "assets/images/son-kapi.webp",
+          "quote": "Tapınağın içindeki hava ağırlaşmıştı.",
+          "sourceStart": 81371,
+          "sourceEnd": 81408,
+          "unlock": 81408,
+          "characters": []
+        }
+      ]
+    },
+    "son-kapi": {
+      "name": "Son Kapı",
+      "src": "assets/images/son-kapi.webp",
+      "areas": [
+        {
+          "id": "kapinin-sesi",
+          "name": "BÖLÜM 25 — Kapının Ötesindeki Ses",
+          "label": "Kapının Ötesindeki Ses",
+          "quote": "Kuzey vadisinde Kael, siyah taş kapının önünde durmuştu.",
+          "sourceChapter": 25,
+          "src": "assets/images/kapinin-sesi.webp",
+          "memorySrc": "assets/images/kapinin-sesi.webp",
+          "x": 28,
+          "y": 37,
+          "sourceStart": 100477,
+          "sourceEnd": 100533,
+          "unlock": 100533,
+          "chapter": {
+            "id": "chapter-25",
+            "number": 25,
+            "sourceChapter": 25,
+            "title": "BÖLÜM 25 — Kapının Ötesindeki Ses",
+            "offset": 100442
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "nerath",
+          "name": "BÖLÜM 26 — Nerath",
+          "label": "Nerath",
+          "quote": "Kapının ötesindeki yer, hiçbirinin daha önce gördüğü bir dünyaya benzemiyordu.",
+          "sourceChapter": 26,
+          "src": "assets/images/nerath.webp",
+          "memorySrc": "assets/images/nerath.webp",
+          "x": 50,
+          "y": 37,
+          "sourceStart": 102450,
+          "sourceEnd": 102528,
+          "unlock": 102528,
+          "chapter": {
+            "id": "chapter-26",
+            "number": 26,
+            "sourceChapter": 26,
+            "title": "BÖLÜM 26 — Nerath",
+            "offset": 102431
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "uc-muhur",
+          "name": "BÖLÜM 27 — Üç Mührün Sonu",
+          "label": "Üç Mührün Sonu",
+          "quote": "Nerath'ın bulunduğu alanın merkezinde üç büyük taş yükseliyordu.",
+          "sourceChapter": 27,
+          "src": "assets/images/uc-muhur.webp",
+          "memorySrc": "assets/images/uc-muhur.webp",
+          "x": 72,
+          "y": 37,
+          "sourceStart": 104748,
+          "sourceEnd": 104812,
+          "unlock": 104812,
+          "chapter": {
+            "id": "chapter-27",
+            "number": 27,
+            "sourceChapter": 27,
+            "title": "BÖLÜM 27 — Üç Mührün Sonu",
+            "offset": 104721
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "son-sinav",
+          "name": "BÖLÜM 28 — Son Sınav",
+          "label": "Son Sınav",
+          "quote": "Nerath serbest kalmıştı. Fakat özgürlüğüne kavuşması, geçmişteki bütün sorunların bir anda çözüldüğü anlamına gelmiyordu.",
+          "sourceChapter": 28,
+          "src": "assets/images/son-sinav.webp",
+          "memorySrc": "assets/images/son-sinav.webp",
+          "x": 28,
+          "y": 51,
+          "sourceStart": 106832,
+          "sourceEnd": 106953,
+          "unlock": 106953,
+          "chapter": {
+            "id": "chapter-28",
+            "number": 28,
+            "sourceChapter": 28,
+            "title": "BÖLÜM 28 — Son Sınav",
+            "offset": 106810
+          },
+          "characters": [],
+          "discoveries": []
+        }
+      ]
+    },
+    "ejderha-yurdu": {
+      "name": "Ejderhaların Yurdu",
+      "src": "assets/images/aethor-yurt.webp",
+      "areas": [
+        {
+          "id": "aethor-yurt",
+          "name": "BÖLÜM 20 — EJDERHALARIN YURDU",
+          "label": "EJDERHALARIN YURDU",
+          "quote": "Kapının ardında, daha önce hiçbir insanın görmediği bir dünya uzanıyordu.",
+          "sourceChapter": 20,
+          "src": "assets/images/aethor-yurt.webp",
+          "memorySrc": "assets/images/aethor-yurt.webp",
+          "x": 28,
+          "y": 37,
+          "sourceStart": 83697,
+          "sourceEnd": 83770,
+          "unlock": 83770,
+          "chapter": {
+            "id": "chapter-20",
+            "number": 20,
+            "sourceChapter": 20,
+            "title": "BÖLÜM 20 — EJDERHALARIN YURDU",
+            "offset": 83666
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "iki-dunyanin-kaderi",
+          "name": "BÖLÜM 21 — İKİ DÜNYANIN KADERİ",
+          "label": "İKİ DÜNYANIN KADERİ",
+          "quote": "Sonra kanatlarını açarak karanlık gökyüzüne yükseldi.",
+          "sourceChapter": 21,
+          "src": "assets/images/iki-dunyanin-kaderi.webp",
+          "memorySrc": "assets/images/iki-dunyanin-kaderi.webp",
+          "x": 50,
+          "y": 37,
+          "sourceStart": 93427,
+          "sourceEnd": 93480,
+          "unlock": 93480,
+          "chapter": {
+            "id": "chapter-21",
+            "number": 21,
+            "sourceChapter": 21,
+            "title": "BÖLÜM 21 — İKİ DÜNYANIN KADERİ",
+            "offset": 86375
+          },
+          "characters": [],
+          "discoveries": []
+        }
+      ]
+    }
+  }
+}
