@@ -89,8 +89,8 @@
             <p>İlk sayı · Yeniden kuruluş</p>
           </header>
           <article class="finale-newspaper-lead">
-            <h4>Meydanın ilk pazarı</h4>
-            <p>Ravenhill’in büyük meydanında bu sabah ilk tezgâhlar açıldı. Dağ köylerinden gelenler bal ve yün sattı. Fırıncılar, meydanı onaran ustalara ilk somunları ayırdı. Gelecek hafta pazara komşu krallıklardan tüccarlar da katılacak.</p>
+            <h4>Ravenhill’de dönüş kutlaması</h4>
+            <p>Kael ile yol arkadaşları döndüğünde köy halkı meydanda toplandı. Müzik çalarken ejderhalar köyün üzerinde süzüldü.</p>
             <figure>
               <img src="./assets/images/eve-donus.webp" width="1080" height="720" loading="lazy" alt="Ravenhill’de yolcuların karşılandığı meydan.">
               <figcaption>Ravenhill’de sabah.</figcaption>
@@ -98,12 +98,12 @@
           </article>
           <div class="finale-newspaper-briefs">
             <article>
-              <h4>Okul yeniden açıldı</h4>
-              <p>Meydanın yanındaki okul ilk öğrencilerini karşıladı. Kütüphaneden getirilen kitaplar raflara dizildi. İlk dersin ardından öğrenciler, avluya astıkları panoya öğrenmek istedikleri konuları yazdı.</p>
+              <h4>Valthera’nın ötesinde yeni yerleşimler</h4>
+              <p>Yıllar içinde Valthera büyüdü. İnsanlar ile ejderhalar eski sınırların ötesinde birlikte yaşamaya başladı.</p>
             </article>
             <article>
-              <h4>Köprünün fenerleri yandı</h4>
-              <p>Kuzey köprüsüne yeni fenerler takıldı. Mahalleli, akşam ilk fenerleri yakmak için köprü başında buluştu. Köprüden geçen ilk yolcular, dağ köylerine dönen pazar esnafıydı.</p>
+              <h4>Demirhanede ilk deneme</h4>
+              <p>Elis kendi yaptığı küçük metal parçayı Kael’e gösterdi. Gün batarken demirhanenin ocağı yeniden parladı.</p>
             </article>
           </div>
         </div>
