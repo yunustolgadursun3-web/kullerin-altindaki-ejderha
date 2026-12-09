@@ -660,6 +660,8 @@
   }
 
   function continuationAt(offset) {
+    const volume = bookPlan.volumes?.find(item => item.number !== 1 && item.offset === offset);
+    if (volume) return { ...volume, kicker: volume.label, target: volume.offset };
     const source = (state.story?.sources || []).find((item) => item.charStart === offset);
     if (!source) return null;
     return (bookPlan.continuations || []).find((item) => item.source === source.name) || null;
@@ -794,6 +796,9 @@
     if (offset >= state.text.length) return state.pages.length - 1;
     const frontmatterIndex = state.pages.findIndex((page) => page.type === 'frontmatter');
     if (offset <= 0 && frontmatterIndex >= 0) return frontmatterIndex;
+    const volumeCover = state.pages.findIndex(page => page.type === 'continuation' &&
+      page.continuation.cover && page.sourceStart === offset);
+    if (volumeCover >= 0) return volumeCover;
     // An illustration is anchored to the first character of its following text.
     // Preserve that distinct reading position when restoring or reflowing.
     const artIndex = state.pages.findIndex((page) => page.type === 'art' && page.sourceStart === offset);
@@ -1291,14 +1296,22 @@
       arrow.type = 'button';
       arrow.className = 'continuation-arrow';
       arrow.textContent = '→';
-      arrow.setAttribute('aria-label', `${page.continuation.title || 'Devam'} bölümüne geç`);
+      arrow.setAttribute('aria-label', page.continuation.cover ? '22. bölümü aç' : `${page.continuation.title || 'Devam'} bölümüne geç`);
       arrow.addEventListener('pointerdown', (event) => event.stopPropagation());
       arrow.addEventListener('pointerup', (event) => event.stopPropagation());
       arrow.addEventListener('click', (event) => {
         event.stopPropagation();
-        goTo(index + (singlePage() ? 1 : 2), { animate: true, direction: 1 });
+        const target = page.continuation.target;
+        if (target === undefined) goTo(index + (singlePage() ? 1 : 2), { animate: true });
+        else goTo(pageAtTextOffset(target), { offset: target, animate: true });
       });
-      content.append(kicker, title, arrow);
+      content.append(kicker, title);
+      if (page.continuation.cover) {
+        article.classList.add('volume-continuation');
+        const cover = makeImage(page.continuation.cover, 'volume-page-cover');
+        content.append(cover);
+      }
+      content.append(arrow);
       article.setAttribute('aria-label', `${page.continuation.title || 'Devam'} geçiş sayfası`);
     } else if (page.type === 'discovery') {
       article.classList.add('discovery-page');
@@ -1620,8 +1633,9 @@
     setNavState(el.pageNext, start + step >= total);
   }
 
+  let referenceOrigin = null;
   function persistBookmark() {
-    if (!state.readerOpen) return;
+    if (!state.readerOpen || referenceOrigin) return;
     const offset = sourceOffsetForCurrentPage();
     storageSet(BOOKMARK_KEY, JSON.stringify({
       offset, page: state.active, anchor: { ...sourceAnchor(offset), leaf: state.activeLeaf },
@@ -2179,6 +2193,7 @@
     cancelTurn();
     window.BookSceneFx?.clear();
     if (!state.bookmarkSuspended) persistBookmark();
+    referenceOrigin = null;
     clearFlowTracking();
     disposeSceneVideos();
     exitCinematicFullscreen();
@@ -2524,12 +2539,27 @@ document.addEventListener('visibilitychange', () => {
       applySettings({ repaginate: true, fromProfile: true });
     },
     openSettings, closeSettings, home: showCover,
-    async seek(offset, { preferText = false, anchor = null } = {}) {
+    referenceOrigin: () => referenceOrigin,
+    async returnToReading() {
+      const origin = referenceOrigin;
+      if (!origin) return false;
+      const returned = await window.BookReader.seek(origin.offset, { anchor: origin, preferText: !origin.leaf });
+      if (returned) {
+        referenceOrigin = null;
+        persistBookmark();
+      }
+      return returned;
+    },
+    async seek(offset, { preferText = false, anchor = null, reference = false } = {}) {
       for(let n=0;state.isTurning&&n<8;n++)await new Promise(resolve=>setTimeout(resolve,80));
       if(state.isTurning)return false;
       const at = restoredOffset({ offset: Number(offset) || 0, anchor });
       const leaf = !anchor?.sourceHash || anchor.sourceHash === state.story.sha256 ? anchor?.leaf : null;
       const text = preferText || leaf === null && Boolean(anchor);
+      if (reference && state.readerOpen && !referenceOrigin) {
+        const location = readerLocation();
+        if (at !== location.offset || (leaf && leaf !== location.anchor.leaf)) referenceOrigin = location.anchor;
+      }
       if (!state.readerOpen) await showReader({ anchor: at, leaf, preferText: text });
       else goTo(pageAtAnchor(at, leaf, text), { offset: at });
       return true;

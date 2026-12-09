@@ -20,6 +20,36 @@
     "width": 960,
     "height": 1440
   },
+  "volumes": [
+    {
+      "number": 1,
+      "chapter": 0,
+      "label": "I. Kitap",
+      "title": "Unutulan Hanedan",
+      "art": "ejderha-cover",
+      "offset": 0,
+      "cover": {
+        "src": "assets/images/ejderha-cover.webp",
+        "alt": "Kael Draven Ravenhill’deki demirhanesinde. Dağların üstünde beyaz ejderha Aethor görülüyor.",
+        "width": 960,
+        "height": 1440
+      }
+    },
+    {
+      "number": 2,
+      "chapter": 22,
+      "label": "II. Kitap",
+      "title": "Son Yemin",
+      "art": "son-yemin-cover",
+      "offset": 93622,
+      "cover": {
+        "src": "assets/images/son-yemin-cover.webp",
+        "alt": "Kael ve beyaz ejderha Aethor, kül yağan kuzey vadisinde siyah taş kapının önünde.",
+        "width": 960,
+        "height": 1440
+      }
+    }
+  ],
   "reader": {
     "appendEndPage": true,
     "appendLetter": false,
@@ -1404,6 +1434,17 @@
           "artAfter": true,
           "placement": "inline",
           "unlock": 111062
+        },
+        {
+          "id": "elis-metal-parcasi",
+          "src": "assets/images/elis-metal-parcasi.webp",
+          "alt": "Elis kendi yaptığı küçük metal parçasını, gün batımında Ravenhill demirhanesinin önünde Kael’e gösteriyor.",
+          "width": 1200,
+          "height": 800,
+          "anchor": "Kael parçayı aldı, dikkatlice inceledi.",
+          "artAfter": true,
+          "placement": "full",
+          "unlock": 115223
         }
       ],
       "galleryImage": {

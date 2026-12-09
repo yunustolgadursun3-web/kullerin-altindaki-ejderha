@@ -50,7 +50,7 @@
   let returnFocus = null;
 
   async function jump(offset, options) {
-    const found = await reader.seek(offset, options);
+    const found = await reader.seek(offset, { ...options, reference: active === 'search' || active === 'images' });
     if (found) dialog.close();
     else status.textContent = 'Sayfa hazır olunca yeniden deneyebilirsin.';
     return found;

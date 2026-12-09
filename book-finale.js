@@ -5,7 +5,7 @@
   if (!app || !world) return;
   const questions = world.chronicle?.quiz || [];
 
-  const journey = world.scenes.filter(scene => ['kul-saray','kael-demirhane','valthera-varis','yeralti-sehri','son-kapi','aethor-yurt','eve-donus'].includes(scene.id)).map(scene => ({ ...scene, title: scene.alt }));
+  const journey = world.scenes.filter(scene => ['kul-saray','kael-demirhane','valthera-varis','yeralti-sehri','son-kapi','aethor-yurt','eve-donus','elis-metal-parcasi'].includes(scene.id)).map(scene => ({ ...scene, title: scene.alt }));
 
   const dialog = document.createElement('dialog');
   dialog.id = 'book-finale';
@@ -19,6 +19,7 @@
       <button type="button" data-finale-view="compare" aria-current="true" aria-controls="finale-compare">Önce ve sonra</button>
       <button type="button" data-finale-view="letters" aria-controls="finale-letters">Mektuplar</button>
       <button type="button" data-finale-view="album" aria-controls="finale-album">Final albümü</button>
+      <button type="button" data-finale-view="forge" aria-controls="finale-forge">Demirhane anıları</button>
       <button type="button" data-finale-view="newspaper" aria-controls="finale-newspaper">Gazete</button>
       ${questions.length ? '<button type="button" data-finale-view="quiz" aria-controls="finale-quiz">Bilgi testi</button>' : ''}
     </nav>
@@ -108,6 +109,19 @@
           </div>
         </div>
       </section>
+      <section id="finale-forge" data-finale-panel="forge" hidden>
+        <h3>Kael’in demirhanesinden iki anı</h3>
+        <div class="finale-forge-pair">
+          <button type="button" data-forge-scene="elis-elma">
+            <img src="./assets/images/elis-elma-480.webp" loading="lazy" decoding="async" alt="Elis örgülü saçları ve mavi elbisesiyle demirhaneye bir sepet elma getiriyor.">
+            <span><small>1. Bölüm</small><strong>Elis’in elma sepeti ↗</strong></span>
+          </button>
+          <button type="button" data-forge-scene="elis-metal-parcasi">
+            <img src="./assets/images/elis-metal-parcasi-480.webp" loading="lazy" decoding="async" alt="Elis demirhanenin önünde, kendi yaptığı metal parçayı Kael’in avucuna bırakıyor.">
+            <span><small>30. Bölüm</small><strong>Elis’in ilk metal parçası ↗</strong></span>
+          </button>
+        </div>
+      </section>
       ${questions.length ? '<section id="finale-quiz" data-finale-panel="quiz" hidden><h3>Yolculuğu ne kadar hatırlıyorsun?</h3><div class="finale-quiz-body"></div></section>' : ''}
     </div>`;
   app.append(dialog);
@@ -167,6 +181,21 @@
     button.addEventListener('click', () => {
       sceneIndex += Number(button.dataset.albumStep);
       showScene();
+    });
+  }
+  for (const button of dialog.querySelectorAll('[data-forge-scene]')) {
+    button.addEventListener('click', async () => {
+      const reader = window.BookReader;
+      const illustration = reader.illustrations().find(item =>
+        item.src === 'assets/images/' + button.dataset.forgeScene + '.webp');
+      if (!illustration) return;
+      dialog.close();
+      await reader.seek(illustration.offset, {
+        anchor: { ...reader.sourceAnchor(illustration.offset), leaf: illustration.leaf },
+        preferText: !illustration.leaf,
+        reference: true,
+      });
+      window.BookChronicle?.readingFocus();
     });
   }
   if (questions.length) setupQuiz(dialog.querySelector('.finale-quiz-body'));

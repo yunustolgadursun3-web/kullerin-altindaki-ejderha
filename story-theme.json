@@ -801,6 +801,23 @@
       "offset": 111042,
       "memoryOffset": 111042,
       "memoryUnlock": 111062
+    },
+    {
+      "id": "elis-metal-parcasi",
+      "chapter": 30,
+      "anchor": "Kael parçayı aldı, dikkatlice inceledi.",
+      "memoryQuote": "Kael parçayı aldı, dikkatlice inceledi.",
+      "src": "assets/images/elis-metal-parcasi.webp",
+      "alt": "Elis kendi yaptığı küçük metal parçasını, gün batımında Ravenhill demirhanesinin önünde Kael’e gösteriyor.",
+      "width": 1200,
+      "height": 800,
+      "places": [
+        "ravenhill"
+      ],
+      "placement": "full",
+      "offset": 115184,
+      "memoryOffset": 115184,
+      "memoryUnlock": 115223
     }
   ],
   "facts": [
@@ -2012,6 +2029,16 @@
       "src": "assets/images/detail/yillar-sonra.webp",
       "width": 764,
       "height": 508
+    },
+    "assets/images/elis-metal-parcasi.webp": {
+      "src": "assets/images/detail/elis-metal-parcasi.webp",
+      "width": 1200,
+      "height": 800
+    },
+    "assets/images/son-yemin-cover.webp": {
+      "src": "assets/images/detail/son-yemin-cover.webp",
+      "width": 960,
+      "height": 1440
     }
   }
 }

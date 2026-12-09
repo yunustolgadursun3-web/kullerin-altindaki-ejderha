@@ -187,7 +187,7 @@
         button('Sahneye dön', 'chronicle-button', async () => {
           returningToPassage = true;
           reminder.close();
-          await reader.seek(record.sourceStart, { preferText: true });
+          await reader.seek(record.sourceStart, { preferText: true, reference: true });
           readingFocus();
         }),
       );

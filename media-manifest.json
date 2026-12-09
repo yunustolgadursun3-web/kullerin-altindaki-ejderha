@@ -107,6 +107,13 @@
       "sha256": "73f05c037b8fa235d4b566217c74f0bf0d90a58ec312ff2296bd1bde0eb2d30d"
     },
     {
+      "id": "elis-metal-parcasi.webp",
+      "src": "assets/images/detail/elis-metal-parcasi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "9cb59f2973528c8a9cce2020b6aafd9f08e0e1279a4cf4cee95c2c4118f10587"
+    },
+    {
       "id": "eski-belgeler.webp",
       "src": "assets/images/detail/eski-belgeler.webp",
       "storyId": "kullerin-altindaki-ejderha",
@@ -268,6 +275,13 @@
       "sha256": "9aab6e65607ad0916fd7ee3200d2063c95537a4d98d943dfb2b0ae781a82c879"
     },
     {
+      "id": "son-yemin-cover.webp",
+      "src": "assets/images/detail/son-yemin-cover.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "4caf99a27c858ffa08f4355010fb39434c855ac12281cb0e3a773508c10564b7"
+    },
+    {
       "id": "uc-muhur.webp",
       "src": "assets/images/detail/uc-muhur.webp",
       "storyId": "kullerin-altindaki-ejderha",
@@ -385,6 +399,20 @@
       "storyId": "kullerin-altindaki-ejderha",
       "type": "image",
       "sha256": "73f05c037b8fa235d4b566217c74f0bf0d90a58ec312ff2296bd1bde0eb2d30d"
+    },
+    {
+      "id": "elis-metal-parcasi-480.webp",
+      "src": "assets/images/elis-metal-parcasi-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "2fef67ef2459a38dd7d209fb5ff180de1fe27ef4b75878325d1344ae3208c51e"
+    },
+    {
+      "id": "elis-metal-parcasi.webp",
+      "src": "assets/images/elis-metal-parcasi.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "48e03d9be80ca6e9585c9abbad40dfb18f241e6ccb4cbe1db126b2495d7cd280"
     },
     {
       "id": "eski-belgeler-480.webp",
@@ -749,6 +777,20 @@
       "storyId": "kullerin-altindaki-ejderha",
       "type": "image",
       "sha256": "9aab6e65607ad0916fd7ee3200d2063c95537a4d98d943dfb2b0ae781a82c879"
+    },
+    {
+      "id": "son-yemin-cover-480.webp",
+      "src": "assets/images/son-yemin-cover-480.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "ae85959ceaf42c6e8b33e91cb37ca6484677c42fa8e10179cc5a3a1e4809d7ba"
+    },
+    {
+      "id": "son-yemin-cover.webp",
+      "src": "assets/images/son-yemin-cover.webp",
+      "storyId": "kullerin-altindaki-ejderha",
+      "type": "image",
+      "sha256": "9b8d6fdaa169d9050802c9135b91077a19f2b13ca4ea8ab4e7e3e70280ee438e"
     },
     {
       "id": "uc-muhur-480.webp",
@@ -1297,7 +1339,8 @@
       "gallery": "assets/images/yillar-sonra.webp",
       "opening": null,
       "inserts": [
-        "assets/images/yillar-sonra.webp"
+        "assets/images/yillar-sonra.webp",
+        "assets/images/elis-metal-parcasi.webp"
       ],
       "discoveries": [
         "event-chapter-30"
@@ -2005,6 +2048,29 @@
           "sourceStart": 111042,
           "sourceEnd": 111062,
           "unlock": 111062,
+          "chapter": {
+            "id": "chapter-30",
+            "number": 30,
+            "sourceChapter": 30,
+            "title": "BÖLÜM 30 — Küllerin Altındaki Ejderha",
+            "offset": 111003
+          },
+          "characters": [],
+          "discoveries": []
+        },
+        {
+          "id": "elis-metal-parcasi",
+          "name": "BÖLÜM 30 — Küllerin Altındaki Ejderha",
+          "label": "Küllerin Altındaki Ejderha",
+          "quote": "Kael parçayı aldı, dikkatlice inceledi.",
+          "sourceChapter": 30,
+          "src": "assets/images/elis-metal-parcasi.webp",
+          "memorySrc": "assets/images/elis-metal-parcasi.webp",
+          "x": 14,
+          "y": 65,
+          "sourceStart": 115184,
+          "sourceEnd": 115223,
+          "unlock": 115223,
           "chapter": {
             "id": "chapter-30",
             "number": 30,

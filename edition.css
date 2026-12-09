@@ -470,3 +470,60 @@
 #app .private-desk-header img,
 #app .world-character-grid .portrait-card:is(:hover, :focus-within) > img { transform: none; }
 #app .flat-world-image { display: block; width: 100%; height: auto; max-height: 60dvh; object-fit: contain; border-radius: .3rem; }
+#app .volume-selector {
+  width: min(100%, 31rem);
+  box-sizing: border-box;
+  border: 1px solid #b6957760;
+  border-radius: .5rem;
+  background: #201a1beb;
+  color: #f5e7d7;
+  text-align: start;
+}
+#app .volume-selector > summary {
+  min-height: 44px;
+  padding: .7rem .8rem;
+  box-sizing: border-box;
+  cursor: pointer;
+  font: 600 .84rem/1.3 system-ui, sans-serif;
+}
+#app .volume-selector[open] > summary { border-bottom: 1px solid #b6957755; }
+#app .volume-cards { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .45rem; padding: .45rem; }
+#app .volume-card {
+  display: grid;
+  grid-template-columns: clamp(2.1rem, 8vw, 3.4rem) minmax(0, 1fr);
+  align-items: center;
+  gap: .48rem;
+  padding: .35rem;
+  border: 1px solid #a1836a7c;
+  border-radius: .38rem;
+  background: #352a29;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+#app .volume-card img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: .18rem; }
+#app .volume-card small { display: block; color: #d8b699; font: 600 .69rem/1.35 system-ui, sans-serif; }
+#app .volume-card strong { display: block; margin-top: .18rem; font: 600 .84rem/1.28 Lora, Georgia, serif; }
+#app .volume-continuation .page-content { gap: .42rem; }
+#app .volume-page-cover { width: min(57%, 12.5rem, 26dvh); margin: .15rem auto; }
+#app .volume-page-cover img { display: block; width: 100%; height: auto; border: 1px solid var(--paper-edge); border-radius: .35rem; }
+#app .volume-continuation .folio { display: none; }
+#app .reader-footer:has(#reading-return:not([hidden])) { grid-template-columns: auto minmax(0,1fr) auto; column-gap: .45rem; }
+#app .reader-footer:has(#reading-return:not([hidden])) .progress-wrap { width: 100%; min-width: 0; }
+#app #reading-return {
+  min-height: 44px;
+  padding: .32rem .55rem;
+  border: 1px solid var(--paper-edge);
+  border-radius: .45rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: 650 .72rem/1.3 system-ui, sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+#app #reading-return[hidden] { display: none; }
+#app .finale-forge-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .55rem; }
+#app #book-finale .finale-forge-pair button { display: flex; flex-direction: column; overflow: hidden; padding: 0; text-align: start; }
+#app .finale-forge-pair img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+#app .finale-forge-pair button > span { display: grid; gap: .15rem; padding: .48rem .55rem; }
+#app .finale-forge-pair small { color: #625c40; }
